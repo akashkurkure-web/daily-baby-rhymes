@@ -26,5 +26,14 @@
   "voice_line_style": "gentle, kind",
   "signature": "cream fur, peach ears, lavender flower"
  },
- "_notes": "ref_image files are created from the first approved keyframe of each character (cropped turnaround). Until then the free generator relies on prompt + seed only. Signature colours/accessories are fixed so the cast stays original and recognisable; never prompt with studio names or existing characters."
+ "_notes": "ref_image files are created from the first approved keyframe of each character (cropped turnaround). Until then the free generator relies on prompt + seed only. Signature colours/accessories are fixed so the cast stays original and recognisable; never prompt with studio names or existing characters.",
+ "boy": {
+  "name": "Little Friend (name TBD by Akash)",
+  "role": "sample-episode guest, the child who says hello to the woodland friends",
+  "prompt": "a cute little cartoon toddler boy, original stylized 3D storybook child character, round soft face, short neat black hair with a soft side fringe, big warm brown eyes, warm light-brown skin, rosy cheeks, gentle happy smile, wearing a navy-blue kurta with tiny gold dot motifs, white pajama pants, a thin silver bangle",
+  "seed": 109,
+  "voice_line_style": "n/a (narrator sings)",
+  "signature": "navy kurta with gold dots, white pajamas, silver bangle",
+  "note": "Stylized cartoon only, described in text. No photo is used as model input or stored in the repo."
+ }
 }

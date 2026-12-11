@@ -32,7 +32,7 @@ Make both from one script when possible: long-form first, then a Short from the 
 ## Visual rules (non-negotiable)
 - Warm 3D storybook look from `context/style_bible.md`. Golden hour or soft firefly twilight only.
 - Characters from `context/characters.json` only, with their locked prompt snippet, reference image and seed. Never invent a new main character inside an episode.
-- Friendly wide eyes, closed-mouth or open smiles. **Never:** sharp teeth, angry brows, crying in distress, predators chasing, darkness, storms, fire, falling, injury, weapons, realistic humans.
+- Friendly wide eyes, closed-mouth or open smiles. **Never:** sharp teeth, angry brows, crying in distress, predators chasing, darkness, storms, fire, falling, injury, weapons, realistic or photographic humans (stylized cartoon children are fine).
 - No brand logos, real-world text, or copyrighted characters.
 - Negative prompt always includes: `scary, creepy, horror, sharp teeth, angry, dark, gore, extra limbs, deformed hands, text, watermark, logo, realistic human`.
 

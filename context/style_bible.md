@@ -12,7 +12,7 @@
 > original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos
 
 ## Never
-Scary or angry faces, sharp teeth, predators chasing, falling or injury, darkness, storms, fire, weapons, realistic humans, brand logos, readable text inside images, copyrighted characters.
+Scary or angry faces, sharp teeth, predators chasing, falling or injury, darkness, storms, fire, weapons, realistic or photographic humans (a stylized cartoon child is allowed), brand logos, readable text inside images, copyrighted characters.
 
 ## Prompting notes
 - Keep each prompt under ~80 words: character snippet + action + location + suffix. Long prompts lose the character.

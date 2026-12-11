@@ -9,6 +9,7 @@ for f in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
 k = Kokoro(os.path.join(md, "kokoro-v1.0.onnx"), os.path.join(md, "voices-v1.0.bin"))
 voice = os.environ.get("KOKORO_VOICE", "af_heart"); speed = float(os.environ.get("KOKORO_SPEED", "0.85"))
 lines = json.load(open(os.path.join(ep, "lines.json")))
+os.makedirs(os.path.join(ep, "audio"), exist_ok=True)
 out = []
 for ln in lines:
     samples, sr = k.create(ln["text"], voice=voice, speed=speed, lang="en-us")
