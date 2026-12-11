@@ -68,6 +68,9 @@ for sh in shots:
         try:
             img, model = backend(sh['prompt'], seed)
             break
+        except urllib.error.HTTPError as e:
+            body = e.read(600).decode('utf-8', 'replace')
+            print(f"{sh['id']}: attempt {attempt + 1} failed: HTTP {e.code}: {body}"); time.sleep(3 * (attempt + 1))
         except (urllib.error.URLError, RuntimeError) as e:
             print(f"{sh['id']}: attempt {attempt + 1} failed: {e}"); time.sleep(3 * (attempt + 1))
     else:
