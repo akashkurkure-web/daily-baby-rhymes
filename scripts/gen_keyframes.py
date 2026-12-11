@@ -1,6 +1,6 @@
 """Generate REAL AI keyframes for an episode. Never draws anything itself.
 Usage: python3 scripts/gen_keyframes.py <episode_dir> [--only 04_frog] [--seed-bump N]
-Backends (first ready wins): Cloudflare Workers AI flux-1-schnell -> fal.ai flux/schnell. Exits non-zero if none."""
+Backends (first ready wins): Cloudflare Workers AI flux-1-schnell -> fal.ai flux/schnell -> Pollinations flux (free, no key). Exits non-zero if none."""
 import base64, json, os, subprocess, sys, time, urllib.request, urllib.error
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 EP = sys.argv[1]
@@ -28,6 +28,21 @@ def cloudflare(prompt, seed):
     return base64.b64decode(data['result']['image']), 'cloudflare/@cf/black-forest-labs/flux-1-schnell'
 
 
+def pollinations(prompt, seed):
+    import urllib.parse
+    q = {'width': 1280, 'height': 720, 'seed': seed, 'model': 'flux', 'nologo': 'true', 'enhance': 'false'}
+    url = 'https://image.pollinations.ai/prompt/' + urllib.parse.quote(prompt) + '?' + urllib.parse.urlencode(q)
+    hdr = {'User-Agent': 'daily-baby-rhymes-pipeline'}
+    if os.environ.get('POLLINATIONS_TOKEN'):
+        hdr['Authorization'] = f"Bearer {os.environ['POLLINATIONS_TOKEN']}"
+    with urllib.request.urlopen(urllib.request.Request(url, headers=hdr), timeout=180) as resp:
+        img = resp.read()
+    if len(img) < 20000 or img[:3] not in (b'\xff\xd8\xff', b'\x89PN'):
+        raise RuntimeError(f'pollinations returned {len(img)} bytes, not an image')
+    time.sleep(16)  # anonymous tier rate limit
+    return img, 'pollinations/flux'
+
+
 def fal(prompt, seed):
     data = json.loads(post('https://fal.run/fal-ai/flux/schnell', {'Authorization': f"Key {os.environ['FAL_KEY']}"},
                            {'prompt': prompt, 'seed': seed, 'image_size': 'landscape_16_9', 'num_inference_steps': 4}))
@@ -36,7 +51,8 @@ def fal(prompt, seed):
         return resp.read(), 'fal-ai/flux/schnell'
 
 
-backend = cloudflare if 'cloudflare_workers_ai' in ready else fal if 'fal' in ready else None
+backend = (cloudflare if 'cloudflare_workers_ai' in ready else fal if 'fal' in ready
+           else pollinations if 'pollinations' in ready else None)
 if backend is None:
     sys.exit(f'STOP: ready generators {ready} have no keyframe backend here yet (ComfyUI goes through comfyui-mcp).')
 

@@ -37,6 +37,9 @@ if acct and tok:
 else:
     res['cloudflare_workers_ai'] = {'ready': False, 'detail': 'CLOUDFLARE_ACCOUNT_ID and/or CLOUDFLARE_API_TOKEN not set'}
 
+code, body = get('https://image.pollinations.ai/models', timeout=10)
+res['pollinations'] = {'ready': code == 200, 'detail': f'image.pollinations.ai -> {code or body[:120]} (free, no key; watermark unless POLLINATIONS_TOKEN)'}
+
 fal = os.environ.get('FAL_KEY')
 res['fal'] = {'ready': bool(fal), 'detail': 'FAL_KEY set (not verified)' if fal else 'FAL_KEY not set'}
 
