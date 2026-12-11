@@ -52,4 +52,4 @@ else:
 if not ready:
     print('\nSTOP: no real image/video generator is connected. Do not build. Connect one of the above first.', file=sys.stderr)
     sys.exit(2)
-print('\nOK: generator(s) ready:', ', '.join(ready))
+print('\nOK: generator(s) ready:', ', '.join(ready), file=sys.stderr)
