@@ -22,7 +22,7 @@ def post(url, headers, payload, timeout=120):
 def cloudflare(prompt, seed):
     acct, tok = os.environ['CLOUDFLARE_ACCOUNT_ID'], os.environ['CLOUDFLARE_API_TOKEN']
     url = f'https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/flux-1-schnell'
-    data = json.loads(post(url, {'Authorization': f'Bearer {tok}'}, {'prompt': prompt[:2048], 'steps': 8, 'seed': seed}))
+    data = json.loads(post(url, {'Authorization': f'Bearer {tok}'}, {'prompt': prompt[:2048], 'steps': 8}))
     if not data.get('success', True) or 'result' not in data:
         raise RuntimeError(f'cloudflare error: {str(data)[:300]}')
     return base64.b64decode(data['result']['image']), 'cloudflare/@cf/black-forest-labs/flux-1-schnell'
