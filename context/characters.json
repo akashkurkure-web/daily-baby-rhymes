@@ -1,0 +1,27 @@
+{
+  "mole": {
+    "name": "Little Mole",
+    "role": "lead, curious and gentle",
+    "prompt": "Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks",
+    "ref_image": "assets/ref_images/mole_v1.png",
+    "seed": 101,
+    "voice_line_style": "soft, sleepy, warm"
+  },
+  "frog": {
+    "name": "Froggy",
+    "role": "bouncy friend, counting and sounds",
+    "prompt": "Froggy, a small round baby frog with glossy lime-green skin, a pale yellow-green belly, big friendly bulging eyes on top of its head, a wide happy smile, rosy cheeks",
+    "ref_image": "assets/ref_images/frog_v1.png",
+    "seed": 104,
+    "voice_line_style": "bright, playful"
+  },
+  "bunny": {
+    "name": "Bunny",
+    "role": "kind friend, sharing and colours",
+    "prompt": "Bunny, a fluffy small baby bunny with snow-white fur, long upright ears with pink insides, a tiny pink nose, big dark sparkly eyes, rosy cheeks",
+    "ref_image": "assets/ref_images/bunny_v1.png",
+    "seed": 106,
+    "voice_line_style": "gentle, kind"
+  },
+  "_notes": "ref_image files are created from the first approved keyframe of each character (cropped turnaround). Until then the free generator relies on prompt + seed only."
+}
