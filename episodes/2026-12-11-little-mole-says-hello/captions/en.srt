@@ -1,0 +1,44 @@
+1
+00:00:00,800 --> 00:00:02,657
+Little Mole Says Hello!
+
+2
+00:00:03,256 --> 00:00:06,287
+Little Mole wakes up. Yawn, yawn, yawn.
+
+3
+00:00:06,887 --> 00:00:09,449
+Peeking out to see the golden dawn.
+
+4
+00:00:10,048 --> 00:00:13,996
+Hello, sun! Hello, tree! Hello, forest! Hello, me!
+
+5
+00:00:14,596 --> 00:00:17,350
+Froggy hops by. One, two, three!
+
+6
+00:00:17,949 --> 00:00:20,169
+Ribbit, ribbit! Come and see!
+
+7
+00:00:20,769 --> 00:00:24,718
+Hello, sun! Hello, tree! Hello, forest! Hello, me!
+
+8
+00:00:25,317 --> 00:00:28,070
+Bunny brings a berry, round and red.
+
+9
+00:00:28,670 --> 00:00:31,103
+Let's all share it, Little Mole said.
+
+10
+00:00:31,704 --> 00:00:35,652
+Hello, sun! Hello, tree! Hello, forest! Hello, me!
+
+11
+00:00:36,252 --> 00:00:39,048
+Bye bye, friends! See you tomorrow!
+

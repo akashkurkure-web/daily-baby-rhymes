@@ -1,0 +1,13 @@
+[
+ {"id":"title","scene":"title","text":"Little Mole Says Hello!","caption":"Little Mole Says Hello!"},
+ {"id":"v1a","scene":"mole_wake","text":"Little Mole wakes up. Yawn, yawn, yawn.","caption":"Yawn, yawn, yawn!"},
+ {"id":"v1b","scene":"mole_wake","text":"Peeking out to see the golden dawn.","caption":"Golden dawn"},
+ {"id":"c1","scene":"chorus","text":"Hello, sun! Hello, tree! Hello, forest! Hello, me!","caption":"Hello!"},
+ {"id":"v2a","scene":"frog","text":"Froggy hops by. One, two, three!","caption":"1  2  3"},
+ {"id":"v2b","scene":"frog","text":"Ribbit, ribbit! Come and see!","caption":"Ribbit!"},
+ {"id":"c2","scene":"chorus","text":"Hello, sun! Hello, tree! Hello, forest! Hello, me!","caption":"Hello!"},
+ {"id":"v3a","scene":"bunny","text":"Bunny brings a berry, round and red.","caption":"Red berry"},
+ {"id":"v3b","scene":"bunny","text":"Let's all share it, Little Mole said.","caption":"Share!"},
+ {"id":"c3","scene":"chorus","text":"Hello, sun! Hello, tree! Hello, forest! Hello, me!","caption":"Hello!"},
+ {"id":"bye","scene":"goodbye","text":"Bye bye, friends! See you tomorrow!","caption":"See you tomorrow!"}
+]

@@ -22,3 +22,8 @@ episodes/*/render/
 # OS
 .DS_Store
 Thumbs.db
+
+# local model weights
+models/
+*.onnx
+voices-*.bin
