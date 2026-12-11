@@ -1,27 +1,30 @@
 {
-  "mole": {
-    "name": "Little Mole",
-    "role": "lead, curious and gentle",
-    "prompt": "Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks",
-    "ref_image": "assets/ref_images/mole_v1.png",
-    "seed": 101,
-    "voice_line_style": "soft, sleepy, warm"
-  },
-  "frog": {
-    "name": "Froggy",
-    "role": "bouncy friend, counting and sounds",
-    "prompt": "Froggy, a small round baby frog with glossy lime-green skin, a pale yellow-green belly, big friendly bulging eyes on top of its head, a wide happy smile, rosy cheeks",
-    "ref_image": "assets/ref_images/frog_v1.png",
-    "seed": 104,
-    "voice_line_style": "bright, playful"
-  },
-  "bunny": {
-    "name": "Bunny",
-    "role": "kind friend, sharing and colours",
-    "prompt": "Bunny, a fluffy small baby bunny with snow-white fur, long upright ears with pink insides, a tiny pink nose, big dark sparkly eyes, rosy cheeks",
-    "ref_image": "assets/ref_images/bunny_v1.png",
-    "seed": 106,
-    "voice_line_style": "gentle, kind"
-  },
-  "_notes": "ref_image files are created from the first approved keyframe of each character (cropped turnaround). Until then the free generator relies on prompt + seed only."
+ "mole": {
+  "name": "Little Mole",
+  "role": "lead, curious and gentle",
+  "prompt": "Little Mole, an original baby mole character with warm cocoa-brown velvety fur, a short rounded coral-pink nose, big friendly dark eyes, rosy cheeks, small pink digging paws, wearing a tiny mint-green knitted scarf",
+  "ref_image": "assets/ref_images/mole_v1.png",
+  "seed": 101,
+  "voice_line_style": "soft, sleepy, warm",
+  "signature": "cocoa fur, coral nose, mint-green scarf"
+ },
+ "frog": {
+  "name": "Froggy",
+  "role": "bouncy friend, counting and sounds",
+  "prompt": "Froggy, an original baby frog character with soft teal-green skin covered in small butter-yellow spots, a pale cream belly, big round friendly eyes, a wide gentle smile, wearing a little red-and-white mushroom cap as a hat",
+  "ref_image": "assets/ref_images/frog_v1.png",
+  "seed": 104,
+  "voice_line_style": "bright, playful",
+  "signature": "teal skin with yellow spots, mushroom-cap hat"
+ },
+ "bunny": {
+  "name": "Bunny",
+  "role": "kind friend, sharing and colours",
+  "prompt": "Bunny, an original baby bunny character with fluffy cream fur, peach-colored inner ears, a tiny pink nose, big sparkly brown eyes, rosy cheeks, a small lavender flower tucked behind one ear",
+  "ref_image": "assets/ref_images/bunny_v1.png",
+  "seed": 106,
+  "voice_line_style": "gentle, kind",
+  "signature": "cream fur, peach ears, lavender flower"
+ },
+ "_notes": "ref_image files are created from the first approved keyframe of each character (cropped turnaround). Until then the free generator relies on prompt + seed only. Signature colours/accessories are fixed so the cast stays original and recognisable; never prompt with studio names or existing characters."
 }

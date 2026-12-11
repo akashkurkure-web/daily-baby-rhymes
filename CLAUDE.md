@@ -5,7 +5,7 @@ The whole pipeline runs in the cloud (Claude Code cloud sessions + hosted APIs).
 
 ## Media rules (from Akash, 2026-12-11, non-negotiable)
 1. **NO CODE-DRAWN ART.** Never draw characters, animals, trees, sky or environments with SVG, HTML/CSS, Canvas, PIL/numpy shapes or Three.js primitives. Not even as placeholders.
-2. **REAL AI MEDIA ONLY.** Every scene is a real 3D Pixar/storybook-style `.png` keyframe or `.mp4` clip made by a configured image/video generator (ComfyUI via MCP, or an image/video API key in `.env`).
+2. **REAL AI MEDIA ONLY.** Every scene is a real 3D original 3D storybook-style `.png` keyframe or `.mp4` clip made by a configured image/video generator (ComfyUI via MCP, or an image/video API key in `.env`).
 3. **Remotion / FFmpeg role is limited to:** stitching generated `.mp4` clips (or subtle Ken Burns pan/zoom on generated `.png` keyframes when clips are not available); syncing narration, lullaby music and SFX at **-14 LUFS integrated**, music ducked under vocals; overlaying clean, minimal title/outro text and captions.
 4. **FAIL LOUDLY, NEVER FAKE IT.** Before any build run `python3 scripts/check_generators.py`. If no generator is connected, STOP, report which tool/key is missing, and only write `assets_prompts.md` + the pipeline script. Never substitute SVG, drawn or placeholder graphics. Any missing keyframe aborts the render.
 5. **Approval.** Show Akash every episode and get his approval before it is final.
