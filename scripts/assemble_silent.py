@@ -86,7 +86,7 @@ for s, (kind, path), dur in zip(shots, srcs, durs):
         # always keep a little zoom headroom so pans have room to move
         zb = 1.03 if (px or py) else 0
         z = f"max({zb},{z0}+({z1}-{z0})*on/{n})"
-        vf = (f'scale={W * 2}:{H * 2}:force_original_aspect_ratio=increase,crop={W * 2}:{H * 2},'
+        vf = (f'scale={W * 2}:{H * 2}:force_original_aspect_ratio=increase:in_range=auto:out_range=tv,crop={W * 2}:{H * 2},format=yuv420p,'
               f"zoompan=z='{z}':x='(iw-iw/zoom)*{fx}':y='(ih-ih/zoom)*{fy}':d={n}:s={W}x{H}:fps={FPS}")
         run(['ffmpeg', '-y', '-v', 'error', '-i', path, '-vf', vf, '-frames:v', str(n), '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', '-r', str(FPS), out])
     segs.append((out, dur))
@@ -105,7 +105,7 @@ for i in range(1, len(segs)):
         fc.append(f'{prev}[s{i}]concat=n=2:v=1:a=0,fps={FPS}[v{i}]')
         t += segs[i][1]
     prev = f'[v{i}]'
-fc.append(f'{prev}format=yuv420p[v]')
+fc.append(f'{prev}scale=in_range=auto:out_range=tv,format=yuv420p[v]')
 total = t
 slug = os.path.basename(EP).split('-', 3)[-1]
 out = os.path.join(rdir, f'{slug}_{FMT}.mp4')
