@@ -1,0 +1,66 @@
+[
+ {
+  "shot": "01_title",
+  "model": "cloudflare/@cf/black-forest-labs/flux-1-schnell",
+  "seed": 101,
+  "prompt": "Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks, peeking happily out of a round burrow in the ground, centered, wide establishing shot, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark",
+  "file": "episodes/2026-12-11-little-mole-says-hello/frames/01_title.jpg",
+  "time": "2026-12-11T11:36:55Z"
+ },
+ {
+  "shot": "02_mole_wake",
+  "model": "cloudflare/@cf/black-forest-labs/flux-1-schnell",
+  "seed": 102,
+  "prompt": "close-up of Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks, stretching and yawning sleepily with a gentle smile, half out of a cozy burrow, morning sun rays behind, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark",
+  "file": "episodes/2026-12-11-little-mole-says-hello/frames/02_mole_wake.jpg",
+  "time": "2026-12-11T11:36:58Z"
+ },
+ {
+  "shot": "03_chorus_a",
+  "model": "cloudflare/@cf/black-forest-labs/flux-1-schnell",
+  "seed": 103,
+  "prompt": "Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks, Froggy, a small round baby frog with glossy lime-green skin, a pale yellow-green belly, big friendly bulging eyes on top of its head, a wide happy smile, rosy cheeks and Bunny, a fluffy small baby bunny with snow-white fur, long upright ears with pink insides, a tiny pink nose, big dark sparkly eyes, rosy cheeks standing side by side waving hello at the camera, big smiles, medium-wide shot, a warm smiling sun above the trees, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark",
+  "file": "episodes/2026-12-11-little-mole-says-hello/frames/03_chorus_a.jpg",
+  "time": "2026-12-11T11:37:01Z"
+ },
+ {
+  "shot": "04_frog",
+  "model": "cloudflare/@cf/black-forest-labs/flux-1-schnell",
+  "seed": 104,
+  "prompt": "Froggy, a small round baby frog with glossy lime-green skin, a pale yellow-green belly, big friendly bulging eyes on top of its head, a wide happy smile, rosy cheeks, mid-hop over a small mossy log, joyful, Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks watching and clapping in the background, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark",
+  "file": "episodes/2026-12-11-little-mole-says-hello/frames/04_frog.jpg",
+  "time": "2026-12-11T11:37:03Z"
+ },
+ {
+  "shot": "05_chorus_b",
+  "model": "cloudflare/@cf/black-forest-labs/flux-1-schnell",
+  "seed": 105,
+  "prompt": "Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks, Froggy, a small round baby frog with glossy lime-green skin, a pale yellow-green belly, big friendly bulging eyes on top of its head, a wide happy smile, rosy cheeks and Bunny, a fluffy small baby bunny with snow-white fur, long upright ears with pink insides, a tiny pink nose, big dark sparkly eyes, rosy cheeks dancing in a little circle holding hands, joyful, low-angle shot, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark",
+  "file": "episodes/2026-12-11-little-mole-says-hello/frames/05_chorus_b.jpg",
+  "time": "2026-12-11T11:37:05Z"
+ },
+ {
+  "shot": "06_bunny",
+  "model": "cloudflare/@cf/black-forest-labs/flux-1-schnell",
+  "seed": 106,
+  "prompt": "Bunny, a fluffy small baby bunny with snow-white fur, long upright ears with pink insides, a tiny pink nose, big dark sparkly eyes, rosy cheeks gently offering one shiny round red berry to Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks, both smiling, sharing, medium shot, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark",
+  "file": "episodes/2026-12-11-little-mole-says-hello/frames/06_bunny.jpg",
+  "time": "2026-12-11T11:37:07Z"
+ },
+ {
+  "shot": "07_chorus_c",
+  "model": "cloudflare/@cf/black-forest-labs/flux-1-schnell",
+  "seed": 107,
+  "prompt": "Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks, Froggy, a small round baby frog with glossy lime-green skin, a pale yellow-green belly, big friendly bulging eyes on top of its head, a wide happy smile, rosy cheeks and Bunny, a fluffy small baby bunny with snow-white fur, long upright ears with pink insides, a tiny pink nose, big dark sparkly eyes, rosy cheeks sitting together on a mossy log, waving hello, cheerful, wide shot, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark",
+  "file": "episodes/2026-12-11-little-mole-says-hello/frames/07_chorus_c.jpg",
+  "time": "2026-12-11T11:37:09Z"
+ },
+ {
+  "shot": "08_goodbye",
+  "model": "cloudflare/@cf/black-forest-labs/flux-1-schnell",
+  "seed": 108,
+  "prompt": "Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks, Froggy, a small round baby frog with glossy lime-green skin, a pale yellow-green belly, big friendly bulging eyes on top of its head, a wide happy smile, rosy cheeks and Bunny, a fluffy small baby bunny with snow-white fur, long upright ears with pink insides, a tiny pink nose, big dark sparkly eyes, rosy cheeks waving goodbye sleepily, cuddled together on soft moss, the same mossy forest clearing at gentle twilight, lavender and peach sky, soft glowing fireflies, a smiling crescent moon, cozy and calm, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark",
+  "file": "episodes/2026-12-11-little-mole-says-hello/frames/08_goodbye.jpg",
+  "time": "2026-12-11T11:37:11Z"
+ }
+]
