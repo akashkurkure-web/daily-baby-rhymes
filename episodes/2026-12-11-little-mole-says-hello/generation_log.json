@@ -126,5 +126,45 @@
   "prompt": "a cute little cartoon toddler boy, original stylized 3D storybook child character, round soft face, short neat black hair with a soft side fringe, big warm brown eyes, warm light-brown skin, rosy cheeks, gentle happy smile, wearing a navy-blue kurta with tiny gold dot motifs, white pajama pants, a thin silver bangle, together with Little Mole, an original baby mole character with warm cocoa-brown velvety fur, a short small rounded button coral-pink nose (not long, not pointed), big friendly dark eyes, rosy cheeks, small pink digging paws, wearing a tiny mint-green knitted scarf, Froggy, an original baby frog character with soft teal-green skin covered in small butter-yellow spots, a pale cream belly, big round friendly eyes, a wide gentle smile, wearing a little red-and-white mushroom cap as a hat and Bunny, an original baby bunny character with fluffy cream fur, peach-colored inner ears, a tiny pink nose, big sparkly brown eyes, rosy cheeks, a small lavender flower tucked behind one ear cuddled together on soft moss, waving goodbye sleepily, the mossy forest clearing at gentle twilight, lavender and peach sky, glowing fireflies, a smiling crescent moon, original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos",
   "file": "episodes/2026-12-11-little-mole-says-hello/frames/08_goodbye.jpg",
   "time": "2026-12-11T12:02:03Z"
+ },
+ {
+  "shot": "01_title",
+  "model": "cloudflare/@cf/black-forest-labs/flux-1-schnell",
+  "seed": 101,
+  "prompt": "wide establishing shot outdoors in a sun-dappled mossy forest clearing at golden hour, tall trees with soft bokeh, daisies and red-capped mushrooms on the moss, warm glowing light. one small round furry baby mole animal (cocoa-brown fur, tiny coral-pink button nose, small pink paws, mint-green knitted scarf) peeking happily out of a round burrow in the ground, an animal not a person, and beside it a cute cartoon toddler boy (short neat black hair with a soft side fringe, big warm brown eyes, warm light-brown skin, rosy cheeks, navy-blue kurta with tiny gold dots, white pajama pants, thin silver bangle) kneeling and waving hello with a big smile. Only these two characters. original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos",
+  "file": "episodes/2026-12-11-little-mole-says-hello/frames/01_title.jpg",
+  "time": "2026-12-11T12:07:34Z"
+ },
+ {
+  "shot": "03_chorus_a",
+  "model": "cloudflare/@cf/black-forest-labs/flux-1-schnell",
+  "seed": 103,
+  "prompt": "medium-wide shot outdoors in a sun-dappled mossy forest clearing at golden hour, tall trees with soft bokeh, daisies and red-capped mushrooms on the moss, warm glowing light. Exactly four friends standing side by side waving hello at the camera with big smiles: a cute cartoon toddler boy (short neat black hair with a soft side fringe, big warm brown eyes, warm light-brown skin, rosy cheeks, navy-blue kurta with tiny gold dots, white pajama pants, thin silver bangle), one small round furry baby mole animal (cocoa-brown fur, tiny coral-pink button nose, small pink paws, mint-green knitted scarf), one baby frog (teal-green skin with butter-yellow spots, cream belly, little red-and-white mushroom cap hat), and one baby bunny (fluffy cream fur, peach inner ears, small lavender flower behind one ear). Only one of each animal, no duplicates, no other characters, no indoor studio backdrop. original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos",
+  "file": "episodes/2026-12-11-little-mole-says-hello/frames/03_chorus_a.jpg",
+  "time": "2026-12-11T12:07:37Z"
+ },
+ {
+  "shot": "05_chorus_b",
+  "model": "cloudflare/@cf/black-forest-labs/flux-1-schnell",
+  "seed": 105,
+  "prompt": "low-angle shot outdoors in a sun-dappled mossy forest clearing at golden hour, tall trees with soft bokeh, daisies and red-capped mushrooms on the moss, warm glowing light. Exactly four friends dancing in a little circle holding hands, joyful: a cute cartoon toddler boy (short neat black hair with a soft side fringe, big warm brown eyes, warm light-brown skin, rosy cheeks, navy-blue kurta with tiny gold dots, white pajama pants, thin silver bangle), one small round furry baby mole animal (cocoa-brown fur, tiny coral-pink button nose, small pink paws, mint-green knitted scarf), one baby frog (teal-green skin with butter-yellow spots, cream belly, little red-and-white mushroom cap hat), and one baby bunny (fluffy cream fur, peach inner ears, small lavender flower behind one ear). Only one of each animal, no duplicates, no other characters, no indoor studio backdrop. original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos",
+  "file": "episodes/2026-12-11-little-mole-says-hello/frames/05_chorus_b.jpg",
+  "time": "2026-12-11T12:07:40Z"
+ },
+ {
+  "shot": "07_chorus_c",
+  "model": "cloudflare/@cf/black-forest-labs/flux-1-schnell",
+  "seed": 107,
+  "prompt": "wide shot outdoors in a sun-dappled mossy forest clearing at golden hour, tall trees with soft bokeh, daisies and red-capped mushrooms on the moss, warm glowing light. Exactly four friends sitting together on a mossy log, waving hello, cheerful: a cute cartoon toddler boy (short neat black hair with a soft side fringe, big warm brown eyes, warm light-brown skin, rosy cheeks, navy-blue kurta with tiny gold dots, white pajama pants, thin silver bangle), one small round furry baby mole animal (cocoa-brown fur, tiny coral-pink button nose, small pink paws, mint-green knitted scarf), one baby frog (teal-green skin with butter-yellow spots, cream belly, little red-and-white mushroom cap hat), and one baby bunny (fluffy cream fur, peach inner ears, small lavender flower behind one ear). Only one of each animal, no duplicates, no other characters, no indoor studio backdrop. original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos",
+  "file": "episodes/2026-12-11-little-mole-says-hello/frames/07_chorus_c.jpg",
+  "time": "2026-12-11T12:07:44Z"
+ },
+ {
+  "shot": "08_goodbye",
+  "model": "cloudflare/@cf/black-forest-labs/flux-1-schnell",
+  "seed": 108,
+  "prompt": "wide shot outdoors in a mossy forest clearing at gentle twilight, lavender and peach sky between the trees, glowing fireflies, a smiling crescent moon. Exactly four friends cuddled together on soft moss, waving goodbye sleepily: a cute cartoon toddler boy (short neat black hair with a soft side fringe, big warm brown eyes, warm light-brown skin, rosy cheeks, navy-blue kurta with tiny gold dots, white pajama pants, thin silver bangle), one small round furry baby mole animal (cocoa-brown fur, tiny coral-pink button nose, small pink paws, mint-green knitted scarf), one baby frog (teal-green skin with butter-yellow spots, cream belly, little red-and-white mushroom cap hat), and one baby bunny (fluffy cream fur, peach inner ears, small lavender flower behind one ear). Only one of each animal, no duplicates, no other characters, no indoor studio backdrop. original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos",
+  "file": "episodes/2026-12-11-little-mole-says-hello/frames/08_goodbye.jpg",
+  "time": "2026-12-11T12:07:47Z"
  }
 ]
