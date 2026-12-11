@@ -15,7 +15,7 @@ on:
         options: [keyframes, full, render-only]
         default: keyframes
       only:
-        description: "Optional: regenerate only this shot id (e.g. 08_goodbye)"
+        description: "Optional: regenerate only these shot ids, comma-separated (e.g. 01_title,08_goodbye)"
         required: false
         default: ""
 permissions:

@@ -61,7 +61,7 @@ fdir = os.path.join(EP, 'frames'); os.makedirs(fdir, exist_ok=True)
 logp = os.path.join(EP, 'generation_log.json')
 log = json.load(open(logp)) if os.path.exists(logp) else []
 for sh in shots:
-    if only and sh['id'] != only:
+    if only and sh['id'] not in only.split(','):
         continue
     seed = sh['seed'] + bump
     for attempt in range(3):
