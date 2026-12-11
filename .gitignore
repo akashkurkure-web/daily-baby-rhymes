@@ -27,3 +27,4 @@ Thumbs.db
 models/
 *.onnx
 voices-*.bin
+assets/music/lullaby_xylo_*.wav
