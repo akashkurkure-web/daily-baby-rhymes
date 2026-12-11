@@ -12,7 +12,7 @@ on:
         required: true
       step:
         type: choice
-        options: [keyframes, full]
+        options: [keyframes, silent_short, full]
         default: keyframes
 permissions:
   contents: write
@@ -43,6 +43,11 @@ jobs:
         run: python3 scripts/check_generators.py
       - name: Generate keyframes
         run: python3 scripts/gen_keyframes.py "${{ steps.req.outputs.episode }}"
+      - name: Silent Short (keyframes -> Ken Burns scenes + stitched 9:16, audio added later in CapCut)
+        if: steps.req.outputs.step == 'silent_short'
+        run: |
+          python3 scripts/assemble_silent.py "${{ steps.req.outputs.episode }}" --preview
+          python3 scripts/assemble_silent.py "${{ steps.req.outputs.episode }}" --format 9x16
       - name: Cache Kokoro model
         if: steps.req.outputs.step == 'full'
         uses: actions/cache@v4
@@ -66,9 +71,13 @@ jobs:
           E="${{ steps.req.outputs.episode }}"
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f "$E/frames" "$E/generation_log.json" 2>/dev/null || true
-          [ -d "$E/render" ] && git add -f "$E/render" "$E/captions" "$E/audio/timing.json" || true
+          [ -d "$E/render" ] && git add -f "$E/render" || true
+          [ -d "$E/captions" ] && git add -f "$E/captions" || true
+          [ -f "$E/audio/timing.json" ] && git add -f "$E/audio/timing.json" || true
           git commit -m "Generated outputs for $E (${{ steps.req.outputs.step }})" || echo "nothing to commit"
-          git pull --rebase -q origin main && git push origin HEAD:main
+          # push back to the branch the workflow was run from (main or a claude/* branch)
+          B="${GITHUB_REF_NAME}"
+          git pull --rebase -q origin "$B" && git push origin HEAD:"$B"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
