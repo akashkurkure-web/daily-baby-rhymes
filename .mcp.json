@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ffmpeg-skill": {
+      "command": "python3",
+      "args": ["${HOME}/.claude/skills/ffmpeg-skill/mcp/server.py"],
+      "env": {}
+    }
+  }
+}

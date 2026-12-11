@@ -1,0 +1,24 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# dependencies / builds
+node_modules/
+remotion/out/
+.venv/
+__pycache__/
+*.pyc
+
+# heavy generated media (keep metadata, scripts, logs in git)
+episodes/*/frames/
+episodes/*/clips/
+episodes/*/audio/
+episodes/*/render/
+*.mp4
+*.mov
+*.webm
+
+# OS
+.DS_Store
+Thumbs.db
