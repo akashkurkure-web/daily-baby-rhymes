@@ -12,7 +12,7 @@ on:
         required: true
       step:
         type: choice
-        options: [keyframes, full, render-only]
+        options: [keyframes, full, render-only, animate]
         default: keyframes
       only:
         description: "Optional: regenerate only these shot ids, comma-separated (e.g. 01_title,08_goodbye)"
@@ -30,6 +30,7 @@ jobs:
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       FAL_KEY: ${{ secrets.FAL_KEY }}
       POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 1 }
@@ -42,16 +43,25 @@ jobs:
       - name: Install ffmpeg + python deps
         run: |
           sudo apt-get update -y && sudo apt-get install -y ffmpeg
-          pip install kokoro-onnx soundfile numpy
+          pip install kokoro-onnx soundfile numpy gradio_client
       - name: Check generators (fails loudly)
         run: python3 scripts/check_generators.py
       - name: Generate keyframes
-        if: steps.req.outputs.step != 'render-only'
+        if: steps.req.outputs.step != 'render-only' && steps.req.outputs.step != 'animate'
         run: |
           if [ -n "${{ inputs.only }}" ]; then
             python3 scripts/gen_keyframes.py "${{ steps.req.outputs.episode }}" --only "${{ inputs.only }}"
           else
             python3 scripts/gen_keyframes.py "${{ steps.req.outputs.episode }}"
+          fi
+      - name: Animate keyframes into clips (free image-to-video)
+        if: steps.req.outputs.step == 'animate'
+        continue-on-error: true
+        run: |
+          if [ -n "${{ inputs.only }}" ]; then
+            python3 scripts/animate_clips.py "${{ steps.req.outputs.episode }}" --only "${{ inputs.only }}"
+          else
+            python3 scripts/animate_clips.py "${{ steps.req.outputs.episode }}"
           fi
       - name: Cache Kokoro model
         if: steps.req.outputs.step != 'keyframes'
@@ -76,6 +86,7 @@ jobs:
           E="${{ steps.req.outputs.episode }}"
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f "$E/frames" "$E/generation_log.json" 2>/dev/null || true
+          [ -d "$E/clips" ] && git add -f "$E/clips" || true
           [ -d "$E/render" ] && git add -f "$E/render" "$E/captions" "$E/audio/timing.json" || true
           git commit -m "Generated outputs for $E (${{ steps.req.outputs.step }})" || echo "nothing to commit"
           git pull --rebase -q origin main && git push origin HEAD:main

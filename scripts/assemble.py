@@ -73,7 +73,11 @@ for i, (g, s, (kind, path)) in enumerate(zip(groups, shots, src)):
     dur = (g['t1'] - g['t0']) + (XF if i + 1 < len(groups) else 0)
     n = int(round(dur * FPS)); out = os.path.join(tmp, f'seg{i:02d}.mp4')
     if kind == 'clip':
-        vf = f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},tpad=stop_mode=clone:stop_duration={dur}'
+        cd = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path],
+                                  capture_output=True, text=True).stdout.strip() or dur)
+        slow = min(1.6, max(1.0, dur / cd))  # gentle slow-motion to fill the shot (toddler pace), then hold
+        vf = (f'setpts={slow:.3f}*PTS,minterpolate=fps={FPS}:mi_mode=blend,scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,'
+              f'crop={W}:{H},tpad=stop_mode=clone:stop_duration={dur}')
         run(['ffmpeg', '-y', '-v', 'error', '-i', path, '-t', f'{dur:.3f}', '-vf', vf, '-an', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', out])
     else:
         z0, z1, pan = MOVES[g['scene']]
