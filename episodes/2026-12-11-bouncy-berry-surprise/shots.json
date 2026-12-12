@@ -35,7 +35,21 @@
     "z1": 1.05,
     "pan_x": 0,
     "pan_y": 0
-   }
+   },
+   "motion": "the little mole pops up out of the burrow with a springy squash and stretch, his eyes grow wide in a big happy double-take at the shiny strawberry, his nose wiggles fast",
+   "clip_seconds": 5,
+   "sfx_cues": [
+    {
+     "sfx": "assets/sfx/pop.wav",
+     "at": 0.3,
+     "gain_db": -6
+    },
+    {
+     "sfx": "assets/sfx/sparkle.wav",
+     "at": 1.4,
+     "gain_db": -10
+    }
+   ]
   },
   {
    "id": "02_pip",
@@ -52,7 +66,21 @@
     "z1": 1.0,
     "pan_x": 0,
     "pan_y": 0
-   }
+   },
+   "motion": "the little frog lands on top of the strawberry with a soft squash and springs back up, blinks his big eyes and gives a happy wiggle, the mole waves from behind",
+   "clip_seconds": 5,
+   "sfx_cues": [
+    {
+     "sfx": "assets/sfx/boing.wav",
+     "at": 0.4,
+     "gain_db": -6
+    },
+    {
+     "sfx": "assets/sfx/ribbit.wav",
+     "at": 2.2,
+     "gain_db": -10
+    }
+   ]
   },
   {
    "id": "03_reach",
@@ -69,7 +97,21 @@
     "z1": 1.05,
     "pan_x": 0,
     "pan_y": 0
-   }
+   },
+   "motion": "the mole and the frog freeze, slowly turn to look at each other, then both tiptoe toward the strawberry with exaggerated sneaky steps",
+   "clip_seconds": 5,
+   "sfx_cues": [
+    {
+     "sfx": "assets/sfx/tiptoe.wav",
+     "at": 0.8,
+     "gain_db": -10
+    },
+    {
+     "sfx": "assets/sfx/woodblock.wav",
+     "at": 2.6,
+     "gain_db": -12
+    }
+   ]
   },
   {
    "id": "04_catapult",
@@ -86,7 +128,21 @@
     "z1": 1.03,
     "pan_x": 0,
     "pan_y": -1
-   }
+   },
+   "motion": "the frog does a big springy bounce off the red mushroom cap, the mushroom squashes and stretches, the strawberry flies up into the sunbeam in a slow arc, the mole gasps",
+   "clip_seconds": 5,
+   "sfx_cues": [
+    {
+     "sfx": "assets/sfx/sproing.wav",
+     "at": 0.5,
+     "gain_db": -5
+    },
+    {
+     "sfx": "assets/sfx/whistle_up.wav",
+     "at": 1.0,
+     "gain_db": -10
+    }
+   ]
   },
   {
    "id": "05_lookup",
@@ -103,7 +159,21 @@
     "z1": 1.03,
     "pan_x": 1,
     "pan_y": 0
-   }
+   },
+   "motion": "the mole and the frog follow the flying strawberry with their heads left, right, left in perfect sync, mouths in a round O, then wobble a little dizzy",
+   "clip_seconds": 5,
+   "sfx_cues": [
+    {
+     "sfx": "assets/sfx/whistle_down.wav",
+     "at": 0.6,
+     "gain_db": -10
+    },
+    {
+     "sfx": "assets/sfx/wobble.wav",
+     "at": 3.0,
+     "gain_db": -12
+    }
+   ]
   },
   {
    "id": "06_berryhat",
@@ -120,7 +190,21 @@
     "z1": 1.05,
     "pan_x": 0,
     "pan_y": 0
-   }
+   },
+   "motion": "the strawberry lands softly on the mole's head, he squashes down like an accordion and pops back up, then looks up cross-eyed at the berry with a silly smile",
+   "clip_seconds": 5,
+   "sfx_cues": [
+    {
+     "sfx": "assets/sfx/plop.wav",
+     "at": 0.4,
+     "gain_db": -6
+    },
+    {
+     "sfx": "assets/sfx/squeak.wav",
+     "at": 1.6,
+     "gain_db": -10
+    }
+   ]
   },
   {
    "id": "07_laugh",
@@ -137,7 +221,21 @@
     "z1": 1.05,
     "pan_x": 0,
     "pan_y": 0
-   }
+   },
+   "motion": "the little frog laughs so hard he rolls on his back and bounces softly like a rubber ball, kicking his feet in the air, big happy squinting smile",
+   "clip_seconds": 5,
+   "sfx_cues": [
+    {
+     "sfx": "assets/sfx/giggle_trill.wav",
+     "at": 0.5,
+     "gain_db": -9
+    },
+    {
+     "sfx": "assets/sfx/bounce.wav",
+     "at": 1.8,
+     "gain_db": -12
+    }
+   ]
   },
   {
    "id": "08_share",
@@ -154,7 +252,21 @@
     "z1": 1.0,
     "pan_x": 0,
     "pan_y": 0
-   }
+   },
+   "motion": "the mole gives a quick happy head shake like a wet puppy, the frog hops in beside him, both look down smiling at the two strawberry halves on the clover leaf",
+   "clip_seconds": 5,
+   "sfx_cues": [
+    {
+     "sfx": "assets/sfx/rustle.wav",
+     "at": 0.4,
+     "gain_db": -12
+    },
+    {
+     "sfx": "assets/sfx/chime2.wav",
+     "at": 2.2,
+     "gain_db": -10
+    }
+   ]
   },
   {
    "id": "09_crunch",
@@ -171,7 +283,21 @@
     "z1": 1.04,
     "pan_x": 0,
     "pan_y": 0
-   }
+   },
+   "motion": "the mole and the frog tap their strawberry halves together, take a big bite, their cheeks puff up round like little balloons as they chew and wiggle happily",
+   "clip_seconds": 5,
+   "sfx_cues": [
+    {
+     "sfx": "assets/sfx/clink.wav",
+     "at": 0.6,
+     "gain_db": -8
+    },
+    {
+     "sfx": "assets/sfx/munch.wav",
+     "at": 1.5,
+     "gain_db": -12
+    }
+   ]
   },
   {
    "id": "10_hug",
@@ -188,7 +314,21 @@
     "z1": 1.0,
     "pan_x": 0,
     "pan_y": 0
-   }
+   },
+   "motion": "the mole and the frog hug and do a little happy bounce together, swaying side to side as two golden butterflies flutter around them, slow gentle camera pull-back",
+   "clip_seconds": 5,
+   "sfx_cues": [
+    {
+     "sfx": "assets/sfx/harp.wav",
+     "at": 0.3,
+     "gain_db": -10
+    },
+    {
+     "sfx": "assets/sfx/sigh_chime.wav",
+     "at": 3.0,
+     "gain_db": -14
+    }
+   ]
   },
   {
    "id": "thumb",
@@ -199,5 +339,12 @@
    "width": 1920,
    "height": 1088
   }
- ]
+ ],
+ "motion_style": "smooth expressive 3D cartoon animation, bouncy squash and stretch, clear anticipation, gentle comedic timing, characters stay on model, steady camera",
+ "audio": {
+  "music": "assets/music/bouncy_pizz_01.wav",
+  "music_gain_db": -20,
+  "target_lufs": -14,
+  "true_peak": -1.5
+ }
 }
