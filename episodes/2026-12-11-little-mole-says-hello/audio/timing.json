@@ -1,0 +1,90 @@
+[
+ {
+  "id": "title",
+  "scene": "title",
+  "text": "Little Mole Says Hello!",
+  "caption": "Little Mole Says Hello!",
+  "wav": "episodes/2026-12-11-little-mole-says-hello/audio/title.wav",
+  "dur": 1.557
+ },
+ {
+  "id": "v1a",
+  "scene": "mole_wake",
+  "text": "Little Mole wakes up. Yawn, yawn, yawn.",
+  "caption": "Yawn, yawn, yawn!",
+  "wav": "episodes/2026-12-11-little-mole-says-hello/audio/v1a.wav",
+  "dur": 2.731
+ },
+ {
+  "id": "v1b",
+  "scene": "mole_wake",
+  "text": "Peeking out to see the golden dawn.",
+  "caption": "Golden dawn",
+  "wav": "episodes/2026-12-11-little-mole-says-hello/audio/v1b.wav",
+  "dur": 2.261
+ },
+ {
+  "id": "c1",
+  "scene": "chorus",
+  "text": "Hello, sun! Hello, tree! Hello, forest! Hello, me!",
+  "caption": "Hello!",
+  "wav": "episodes/2026-12-11-little-mole-says-hello/audio/c1.wav",
+  "dur": 3.648
+ },
+ {
+  "id": "v2a",
+  "scene": "frog",
+  "text": "Froggy hops by. One, two, three!",
+  "caption": "1  2  3",
+  "wav": "episodes/2026-12-11-little-mole-says-hello/audio/v2a.wav",
+  "dur": 2.453
+ },
+ {
+  "id": "v2b",
+  "scene": "frog",
+  "text": "Ribbit, ribbit! Come and see!",
+  "caption": "Ribbit!",
+  "wav": "episodes/2026-12-11-little-mole-says-hello/audio/v2b.wav",
+  "dur": 1.92
+ },
+ {
+  "id": "c2",
+  "scene": "chorus",
+  "text": "Hello, sun! Hello, tree! Hello, forest! Hello, me!",
+  "caption": "Hello!",
+  "wav": "episodes/2026-12-11-little-mole-says-hello/audio/c2.wav",
+  "dur": 3.648
+ },
+ {
+  "id": "v3a",
+  "scene": "bunny",
+  "text": "Bunny brings a berry, round and red.",
+  "caption": "Red berry",
+  "wav": "episodes/2026-12-11-little-mole-says-hello/audio/v3a.wav",
+  "dur": 2.453
+ },
+ {
+  "id": "v3b",
+  "scene": "bunny",
+  "text": "Let's all share it, Little Mole said.",
+  "caption": "Share!",
+  "wav": "episodes/2026-12-11-little-mole-says-hello/audio/v3b.wav",
+  "dur": 2.133
+ },
+ {
+  "id": "c3",
+  "scene": "chorus",
+  "text": "Hello, sun! Hello, tree! Hello, forest! Hello, me!",
+  "caption": "Hello!",
+  "wav": "episodes/2026-12-11-little-mole-says-hello/audio/c3.wav",
+  "dur": 3.648
+ },
+ {
+  "id": "bye",
+  "scene": "goodbye",
+  "text": "Bye bye, friends! See you tomorrow!",
+  "caption": "See you tomorrow!",
+  "wav": "episodes/2026-12-11-little-mole-says-hello/audio/bye.wav",
+  "dur": 2.496
+ }
+]

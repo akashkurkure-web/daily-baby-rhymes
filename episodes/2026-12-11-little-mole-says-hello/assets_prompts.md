@@ -8,12 +8,12 @@ Alternatives: ComfyUI (Flux dev + IP-Adapter from `assets/ref_images/`) or fal.a
 **Character consistency risk:** flux-1-schnell on Workers AI takes no reference image, so characters are held only by the locked text descriptions + seeds below. Review all 8 keyframes before assembly and regenerate any off-model shot with a new seed.
 
 ## Locked style suffix (appended to every prompt)
-> 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark
+> original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos
 
 ## Locked characters
-- **Little Mole:** Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks
-- **Froggy:** Froggy, a small round baby frog with glossy lime-green skin, a pale yellow-green belly, big friendly bulging eyes on top of its head, a wide happy smile, rosy cheeks
-- **Bunny:** Bunny, a fluffy small baby bunny with snow-white fur, long upright ears with pink insides, a tiny pink nose, big dark sparkly eyes, rosy cheeks
+- **Little Mole:** Little Mole, an original baby mole character with warm cocoa-brown velvety fur, a short rounded coral-pink nose, big friendly dark eyes, rosy cheeks, small pink digging paws, wearing a tiny mint-green knitted scarf
+- **Froggy:** Froggy, an original baby frog character with soft teal-green skin covered in small butter-yellow spots, a pale cream belly, big round friendly eyes, a wide gentle smile, wearing a little red-and-white mushroom cap as a hat
+- **Bunny:** Bunny, an original baby bunny character with fluffy cream fur, peach-colored inner ears, a tiny pink nose, big sparkly brown eyes, rosy cheeks, a small lavender flower tucked behind one ear
 
 ## Shots (one keyframe each, Ken Burns in assembly)
 
@@ -30,45 +30,45 @@ Alternatives: ComfyUI (Flux dev + IP-Adapter from `assets/ref_images/`) or fal.a
 
 ## Full prompts
 
-### 01_title (seed 101)
+### 01_title
 ```
-Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks, peeking happily out of a round burrow in the ground, centered, wide establishing shot, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark
-```
-
-### 02_mole_wake (seed 102)
-```
-close-up of Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks, stretching and yawning sleepily with a gentle smile, half out of a cozy burrow, morning sun rays behind, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark
+Little Mole, an original baby mole character with warm cocoa-brown velvety fur, a short rounded coral-pink nose, big friendly dark eyes, rosy cheeks, small pink digging paws, wearing a tiny mint-green knitted scarf, peeking happily out of a round burrow in the ground, centered, wide establishing shot, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos
 ```
 
-### 03_chorus_a (seed 103)
+### 02_mole_wake
 ```
-Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks, Froggy, a small round baby frog with glossy lime-green skin, a pale yellow-green belly, big friendly bulging eyes on top of its head, a wide happy smile, rosy cheeks and Bunny, a fluffy small baby bunny with snow-white fur, long upright ears with pink insides, a tiny pink nose, big dark sparkly eyes, rosy cheeks standing side by side waving hello at the camera, big smiles, medium-wide shot, a warm smiling sun above the trees, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark
-```
-
-### 04_frog (seed 104)
-```
-Froggy, a small round baby frog with glossy lime-green skin, a pale yellow-green belly, big friendly bulging eyes on top of its head, a wide happy smile, rosy cheeks, mid-hop over a small mossy log, joyful, Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks watching and clapping in the background, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark
+close-up of Little Mole, an original baby mole character with warm cocoa-brown velvety fur, a short rounded coral-pink nose, big friendly dark eyes, rosy cheeks, small pink digging paws, wearing a tiny mint-green knitted scarf, stretching and yawning sleepily with a gentle smile, half out of a cozy burrow, morning sun rays behind, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos
 ```
 
-### 05_chorus_b (seed 105)
+### 03_chorus_a
 ```
-Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks, Froggy, a small round baby frog with glossy lime-green skin, a pale yellow-green belly, big friendly bulging eyes on top of its head, a wide happy smile, rosy cheeks and Bunny, a fluffy small baby bunny with snow-white fur, long upright ears with pink insides, a tiny pink nose, big dark sparkly eyes, rosy cheeks dancing in a little circle holding hands, joyful, low-angle shot, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark
-```
-
-### 06_bunny (seed 106)
-```
-Bunny, a fluffy small baby bunny with snow-white fur, long upright ears with pink insides, a tiny pink nose, big dark sparkly eyes, rosy cheeks gently offering one shiny round red berry to Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks, both smiling, sharing, medium shot, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark
+Little Mole, an original baby mole character with warm cocoa-brown velvety fur, a short rounded coral-pink nose, big friendly dark eyes, rosy cheeks, small pink digging paws, wearing a tiny mint-green knitted scarf, Froggy, an original baby frog character with soft teal-green skin covered in small butter-yellow spots, a pale cream belly, big round friendly eyes, a wide gentle smile, wearing a little red-and-white mushroom cap as a hat and Bunny, an original baby bunny character with fluffy cream fur, peach-colored inner ears, a tiny pink nose, big sparkly brown eyes, rosy cheeks, a small lavender flower tucked behind one ear standing side by side waving hello at the camera, big smiles, medium-wide shot, a warm smiling sun above the trees, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos
 ```
 
-### 07_chorus_c (seed 107)
+### 04_frog
 ```
-Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks, Froggy, a small round baby frog with glossy lime-green skin, a pale yellow-green belly, big friendly bulging eyes on top of its head, a wide happy smile, rosy cheeks and Bunny, a fluffy small baby bunny with snow-white fur, long upright ears with pink insides, a tiny pink nose, big dark sparkly eyes, rosy cheeks sitting together on a mossy log, waving hello, cheerful, wide shot, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark
-```
-
-### 08_goodbye (seed 108)
-```
-Little Mole, a cute baby mole (not a hamster) with a long pointed pink snout, soft velvety dark chocolate-brown fur, big pink spade-shaped digging paws, a cream round belly, big shiny friendly black eyes, rosy cheeks, Froggy, a small round baby frog with glossy lime-green skin, a pale yellow-green belly, big friendly bulging eyes on top of its head, a wide happy smile, rosy cheeks and Bunny, a fluffy small baby bunny with snow-white fur, long upright ears with pink insides, a tiny pink nose, big dark sparkly eyes, rosy cheeks waving goodbye sleepily, cuddled together on soft moss, the same mossy forest clearing at gentle twilight, lavender and peach sky, soft glowing fireflies, a smiling crescent moon, cozy and calm, 3D animated children's storybook film still, Pixar-style render, soft subsurface scattering, velvety fur detail, rounded cute proportions, pastel warm color palette, soft diffuse shadows, shallow depth of field, cinematic 16:9 composition, wholesome and calm, no text, no watermark
+Froggy, an original baby frog character with soft teal-green skin covered in small butter-yellow spots, a pale cream belly, big round friendly eyes, a wide gentle smile, wearing a little red-and-white mushroom cap as a hat, mid-hop over a small mossy log, joyful, Little Mole, an original baby mole character with warm cocoa-brown velvety fur, a short rounded coral-pink nose, big friendly dark eyes, rosy cheeks, small pink digging paws, wearing a tiny mint-green knitted scarf watching and clapping in the background, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos
 ```
 
-## Negative checklist (manual QA, schnell has no negative prompt)
-scary, sharp teeth, angry brows, extra limbs, deformed paws, melted faces, text, watermark, logo, realistic humans, darkness, storms
+### 05_chorus_b
+```
+Little Mole, an original baby mole character with warm cocoa-brown velvety fur, a short rounded coral-pink nose, big friendly dark eyes, rosy cheeks, small pink digging paws, wearing a tiny mint-green knitted scarf, Froggy, an original baby frog character with soft teal-green skin covered in small butter-yellow spots, a pale cream belly, big round friendly eyes, a wide gentle smile, wearing a little red-and-white mushroom cap as a hat and Bunny, an original baby bunny character with fluffy cream fur, peach-colored inner ears, a tiny pink nose, big sparkly brown eyes, rosy cheeks, a small lavender flower tucked behind one ear dancing in a little circle holding hands, joyful, low-angle shot, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos
+```
+
+### 06_bunny
+```
+Bunny, an original baby bunny character with fluffy cream fur, peach-colored inner ears, a tiny pink nose, big sparkly brown eyes, rosy cheeks, a small lavender flower tucked behind one ear gently offering one shiny round red berry to Little Mole, an original baby mole character with warm cocoa-brown velvety fur, a short rounded coral-pink nose, big friendly dark eyes, rosy cheeks, small pink digging paws, wearing a tiny mint-green knitted scarf, both smiling, sharing, medium shot, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos
+```
+
+### 07_chorus_c
+```
+Little Mole, an original baby mole character with warm cocoa-brown velvety fur, a short rounded coral-pink nose, big friendly dark eyes, rosy cheeks, small pink digging paws, wearing a tiny mint-green knitted scarf, Froggy, an original baby frog character with soft teal-green skin covered in small butter-yellow spots, a pale cream belly, big round friendly eyes, a wide gentle smile, wearing a little red-and-white mushroom cap as a hat and Bunny, an original baby bunny character with fluffy cream fur, peach-colored inner ears, a tiny pink nose, big sparkly brown eyes, rosy cheeks, a small lavender flower tucked behind one ear sitting together on a mossy log, waving hello, cheerful, wide shot, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos
+```
+
+### 08_goodbye
+```
+Little Mole, an original baby mole character with warm cocoa-brown velvety fur, a short rounded coral-pink nose, big friendly dark eyes, rosy cheeks, small pink digging paws, wearing a tiny mint-green knitted scarf, Froggy, an original baby frog character with soft teal-green skin covered in small butter-yellow spots, a pale cream belly, big round friendly eyes, a wide gentle smile, wearing a little red-and-white mushroom cap as a hat and Bunny, an original baby bunny character with fluffy cream fur, peach-colored inner ears, a tiny pink nose, big sparkly brown eyes, rosy cheeks, a small lavender flower tucked behind one ear cuddled together on soft moss, waving goodbye sleepily, the mossy forest clearing at gentle twilight, lavender and peach sky, glowing fireflies, a smiling crescent moon, original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos
+```
+
+## Negative checklist (manual QA)
+scary, sharp teeth, angry brows, extra limbs, deformed paws, melted faces, text, watermark, logo, realistic humans, darkness, storms, resemblance to any known studio character

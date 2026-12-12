@@ -73,7 +73,11 @@ for i, (g, s, (kind, path)) in enumerate(zip(groups, shots, src)):
     dur = (g['t1'] - g['t0']) + (XF if i + 1 < len(groups) else 0)
     n = int(round(dur * FPS)); out = os.path.join(tmp, f'seg{i:02d}.mp4')
     if kind == 'clip':
-        vf = f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},tpad=stop_mode=clone:stop_duration={dur}'
+        cd = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path],
+                                  capture_output=True, text=True).stdout.strip() or dur)
+        slow = min(1.6, max(1.0, dur / cd))  # gentle slow-motion to fill the shot (toddler pace), then hold
+        vf = (f'setpts={slow:.3f}*PTS,minterpolate=fps={FPS}:mi_mode=blend,scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,'
+              f'crop={W}:{H},tpad=stop_mode=clone:stop_duration={dur}')
         run(['ffmpeg', '-y', '-v', 'error', '-i', path, '-t', f'{dur:.3f}', '-vf', vf, '-an', '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', out])
     else:
         z0, z1, pan = MOVES[g['scene']]
@@ -95,12 +99,15 @@ for i in range(1, len(segs)):
 cap_dir = os.path.join(tmp, 'caps'); os.makedirs(cap_dir, exist_ok=True)
 fs = 96 if FMT == '16x9' else 84
 draws = []
+# title at top; sung lines at the bottom so they never cover faces (9:16 sits above the Shorts UI)
+ytop = int(H * 0.07)
+ybot = f"{int(H * (0.90 if FMT == '16x9' else 0.74))}-text_h"
 for k, ln in enumerate(lines):
     tf = os.path.join(cap_dir, f'{k}.txt'); open(tf, 'w').write(ln['caption'])
     a, b = ln['start'] - 0.1, ln['start'] + ln['dur'] + GAP - 0.05
     big = ln['id'] == 'title'
     draws.append(f"drawtext=fontfile='{FONT}':textfile='{tf}':fontsize={int(fs * 1.2) if big else fs}:fontcolor=0x5C3A28:"
-                 f"box=1:boxcolor=0xFFF9EE@0.88:boxborderw=34:x=(w-text_w)/2:y={int(H * 0.07)}:"
+                 f"box=1:boxcolor=0xFFF9EE@0.88:boxborderw=28:x=(w-text_w)/2:y={ytop if big else ybot}:"
                  f"alpha='min(1,(t-{a:.2f})/0.35)':enable='between(t,{a:.2f},{b:.2f})'")
 fc.append(f"[{prev}]{','.join(draws)},fade=t=out:st={TOTAL - 1.2:.2f}:d=1.2,format=yuv420p[v]")
 
