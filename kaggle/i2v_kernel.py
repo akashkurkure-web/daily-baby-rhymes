@@ -20,7 +20,9 @@ os.makedirs('/kaggle/working/clips', exist_ok=True); log = {}
 W, H = job.get('width', 768), job.get('height', 512)
 for s in job['shots']:
     t = time.time()
-    img = load_image(os.path.join(root, s['frame'])).resize((W, H))
+    img = load_image(os.path.join(root, s['frame']))
+    sc = max(W / img.width, H / img.height); img = img.resize((round(img.width * sc), round(img.height * sc)))
+    l, tp = (img.width - W) // 2, (img.height - H) // 2; img = img.crop((l, tp, l + W, tp + H))  # center crop, no stretch
     frames = pipe(image=img, prompt=s['prompt'], negative_prompt=NEG, width=W, height=H,
                   num_frames=job.get('num_frames', 121), num_inference_steps=job.get('steps', 40),
                   generator=torch.Generator('cpu').manual_seed(s.get('seed', 42))).frames[0]
