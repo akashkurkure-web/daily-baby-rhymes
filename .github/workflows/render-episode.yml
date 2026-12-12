@@ -52,8 +52,8 @@ jobs:
       - name: Hindi voice test (expressive TTS + SFX + music)
         if: steps.req.outputs.step == 'voice-test'
         run: |
-          pip install -q git+https://github.com/huggingface/parler-tts.git
-          python3 scripts/voice_test.py tests/voice
+          pip install -q edge-tts
+          VOICE_ENGINES=B_edge python3 scripts/voice_test.py tests/voice
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f tests/voice/*.m4a && git commit -m "Voice test outputs" && git pull --rebase -q origin main && git push origin HEAD:main
           exit 0
