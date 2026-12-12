@@ -12,7 +12,7 @@ on:
         required: true
       step:
         type: choice
-        options: [keyframes, full, render-only, animate]
+        options: [keyframes, full, render-only, animate, animate-kaggle]
         default: keyframes
       only:
         description: "Optional: regenerate only these shot ids, comma-separated (e.g. 01_title,08_goodbye)"
@@ -24,13 +24,15 @@ concurrency: { group: render-episode, cancel-in-progress: false }
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 360
     env:
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       FAL_KEY: ${{ secrets.FAL_KEY }}
       POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 1 }
@@ -43,11 +45,11 @@ jobs:
       - name: Install ffmpeg + python deps
         run: |
           sudo apt-get update -y && sudo apt-get install -y ffmpeg
-          pip install kokoro-onnx soundfile numpy gradio_client
+          pip install kokoro-onnx soundfile numpy gradio_client kaggle
       - name: Check generators (fails loudly)
         run: python3 scripts/check_generators.py
       - name: Generate keyframes
-        if: steps.req.outputs.step != 'render-only' && steps.req.outputs.step != 'animate'
+        if: steps.req.outputs.step != 'render-only' && !startsWith(steps.req.outputs.step, 'animate')
         run: |
           if [ -n "${{ inputs.only }}" ]; then
             python3 scripts/gen_keyframes.py "${{ steps.req.outputs.episode }}" --only "${{ inputs.only }}"
@@ -63,6 +65,12 @@ jobs:
           else
             python3 scripts/animate_clips.py "${{ steps.req.outputs.episode }}"
           fi
+      - name: Animate on free Kaggle GPU
+        if: steps.req.outputs.step == 'animate-kaggle'
+        continue-on-error: true
+        run: |
+          if [ -n "${{ inputs.only }}" ]; then O="--only ${{ inputs.only }}"; else O=""; fi
+          python3 scripts/kaggle_animate.py "${{ steps.req.outputs.episode }}" $O
       - name: Cache Kokoro model
         if: steps.req.outputs.step != 'keyframes'
         uses: actions/cache@v4
