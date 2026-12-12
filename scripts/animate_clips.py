@@ -56,6 +56,8 @@ for s in shots['shots']:
     sid = s['id']
     if ONLY and sid not in ONLY:
         continue
+    if s.get('thumbnail'):  # thumbnails stay stills; don't spend GPU quota on them
+        continue
     dst = os.path.join(EP, 'clips', f'{sid}.mp4')
     prompt = f"{s.get('motion', 'the characters move gently and smile')}. {style_motion}"
     secs = float(s.get('clip_seconds', 4.5))

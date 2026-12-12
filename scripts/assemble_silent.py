@@ -13,6 +13,7 @@ FMT = sys.argv[sys.argv.index('--format') + 1] if '--format' in sys.argv else '9
 DRY, PREVIEW = '--dry-run' in sys.argv, '--preview' in sys.argv
 W, H = (1080, 1920) if FMT == '9x16' else (1920, 1080)
 FPS = 30
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 for tool in ('ffmpeg', 'ffprobe'):
     if not shutil.which(tool):
@@ -109,8 +110,60 @@ fc.append(f'{prev}scale=in_range=auto:out_range=tv,format=yuv420p[v]')
 total = t
 slug = os.path.basename(EP).split('-', 3)[-1]
 out = os.path.join(rdir, f'{slug}_{FMT}.mp4')
-run(['ffmpeg', '-y', '-v', 'error', *inputs, '-f', 'lavfi', '-t', f'{total:.3f}', '-i', 'anullsrc=r=48000:cl=stereo',
+
+# audio: original music bed + SFX cues from shots.json "audio"/"sfx_cues", loudness-normalised (-14 LUFS, TP -1.5)
+aud = cfg.get('audio')
+if aud and not DRY:
+    import numpy as np, soundfile as sf
+    SR = 48000
+    mix = np.zeros(int(total * SR) + SR)
+    def load(p):
+        p = os.path.join(ROOT, p)
+        if not os.path.exists(p):
+            sys.exit(f'STOP: audio file missing: {p}')
+        x, sr = sf.read(p, dtype='float64', always_2d=True)
+        if sr != SR:
+            sys.exit(f'STOP: {p} must be 48 kHz')
+        return x.mean(axis=1)
+    m = load(aud['music']) * 10 ** (aud.get('music_gain_db', -20) / 20)
+    if len(m) < len(mix):
+        m = np.tile(m, int(np.ceil(len(mix) / len(m))))
+    mix += m[:len(mix)]
+    fade = int(1.5 * SR); end = int(total * SR); mix[end - fade:end] *= np.linspace(1, 0, fade); mix[end:] = 0
+    start = 0.0
+    for sh, d0 in zip(shots, [float(x.get('dur', 5)) for x in shots]):
+        for c in sh.get('sfx_cues', []):
+            x = load(c['sfx']) * 10 ** (c.get('gain_db', -10) / 20)
+            a = int((start + c['at']) * SR); e = min(len(mix), a + len(x)); mix[a:e] += x[:e - a]
+        start += d0
+    raw = os.path.join(rdir, 'mix_raw.wav'); sf.write(raw, mix[:end].astype(np.float32), SR)
+    I, TP = aud.get('target_lufs', -14), aud.get('true_peak', -1.5)
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', raw, '-af', f'loudnorm=I={I}:TP={TP}:LRA=11:print_format=json', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    js = json.loads(r[r.rindex('{'):r.rindex('}') + 1])
+    os.makedirs(os.path.join(EP, 'audio'), exist_ok=True)
+    final = os.path.join(EP, 'audio', 'mix_final.wav')
+    run(['ffmpeg', '-y', '-v', 'error', '-i', raw, '-af',
+         f"loudnorm=I={I}:TP={TP}:LRA=11:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,aresample=48000",
+         '-ar', '48000', final])
+    os.remove(raw)
+    # loudnorm falls back short of target when SFX peaks hit the TP ceiling: top up with gain + soft limiter
+    for _ in range(2):
+        r = subprocess.run(['ffmpeg', '-nostats', '-i', final, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+        got = float([l for l in r.splitlines() if l.strip().startswith('I:')][-1].split()[1])
+        if abs(got - I) <= 0.5:
+            break
+        tmpw = final.replace('.wav', '.tmp.wav')
+        run(['ffmpeg', '-y', '-v', 'error', '-i', final, '-af', f'volume={I - got:.2f}dB,alimiter=limit={10 ** ((TP - 0.5) / 20):.3f}:level=false:attack=2:release=60', '-ar', '48000', tmpw])
+        os.replace(tmpw, final)
+    ain = ['-i', final]
+else:
+    ain = ['-f', 'lavfi', '-t', f'{total:.3f}', '-i', 'anullsrc=r=48000:cl=stereo']
+run(['ffmpeg', '-y', '-v', 'error', *inputs, *ain,
      '-filter_complex', ';'.join(fc), '-map', '[v]', '-map', f'{len(segs)}:a', '-t', f'{total:.3f}',
      '-c:v', 'libx264', '-preset', 'medium', '-crf', '17', '-pix_fmt', 'yuv420p', '-r', str(FPS),
-     '-c:a', 'aac', '-b:a', '128k', '-ar', '48000', '-movflags', '+faststart', out])
+     '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', '-movflags', '+faststart', out])
+if aud and not DRY:
+    r = subprocess.run(['ffmpeg', '-nostats', '-i', out, '-af', 'ebur128=peak=true', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    lines = [l.strip() for l in r.splitlines()]
+    print('loudness:', [l for l in lines if l.startswith('I:')][-1], '| true peak:', [l for l in lines if l.startswith('Peak:')][-1])
 print(f'wrote {out} ({total:.2f} s) and {len(segs)} scene clips in {rdir}/scenes/')
