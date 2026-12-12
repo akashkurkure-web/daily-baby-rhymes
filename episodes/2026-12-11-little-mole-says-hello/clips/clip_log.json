@@ -1,1 +1,16 @@
-{}
+{
+ "04_frog": {
+  "backend": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+  "prompt": "the frog jumps up high in a joyful hop and lands softly, the mole claps in the background. gentle smooth 3D cartoon animation, soft bouncy natural motion, steady camera, slow gentle push-in",
+  "seconds": 4.5,
+  "took_s": 52.2,
+  "at": "2026-12-12T07:24:57Z"
+ },
+ "06_bunny": {
+  "backend": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+  "prompt": "the bunny hops forward and hands the red berry to the mole, both smile and their ears wiggle. gentle smooth 3D cartoon animation, soft bouncy natural motion, steady camera, slow gentle push-in",
+  "seconds": 4.5,
+  "took_s": 51.3,
+  "at": "2026-12-12T07:25:48Z"
+ }
+}
