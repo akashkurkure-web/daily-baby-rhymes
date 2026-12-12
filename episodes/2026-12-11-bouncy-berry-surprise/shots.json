@@ -346,5 +346,19 @@
   "music_gain_db": -20,
   "target_lufs": -14,
   "true_peak": -1.5
+ },
+ "flow_plan": {
+  "clips": 5,
+  "seconds_each": 8,
+  "runtime_s": 40,
+  "start_frames": [
+   "01_hook",
+   "03_reach",
+   "05_lookup",
+   "07_laugh",
+   "09_crunch"
+  ],
+  "prompts": "flow_prompts.md",
+  "status": "waiting on how Flow is run (Akash)"
  }
 }
