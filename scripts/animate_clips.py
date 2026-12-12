@@ -18,6 +18,15 @@ log_p = os.path.join(EP, 'clips', 'clip_log.json')
 log = json.load(open(log_p)) if os.path.exists(log_p) else {}
 
 
+def client(space):
+    if not TOKEN:
+        return Client(space, verbose=False)
+    try:
+        return Client(space, token=TOKEN, verbose=False)
+    except TypeError:
+        return Client(space, hf_token=TOKEN, verbose=False)
+
+
 def frame(sid):
     for e in ('png', 'jpg', 'jpeg'):
         p = os.path.join(EP, 'frames', f'{sid}.{e}')
@@ -27,7 +36,7 @@ def frame(sid):
 
 
 def wan(img, prompt, secs):
-    c = Client(WAN, hf_token=TOKEN, verbose=False)
+    c = client(WAN)
     out = c.predict(input_image=handle_file(img), prompt=prompt, steps=6, negative_prompt=NEG,
                     duration_seconds=secs, guidance_scale=1, guidance_scale_2=1, seed=42,
                     randomize_seed=True, api_name='/generate_video')
@@ -36,7 +45,7 @@ def wan(img, prompt, secs):
 
 
 def svd(img):
-    c = Client(SVD, hf_token=TOKEN, verbose=False)
+    c = client(SVD)
     out = c.predict(handle_file(img), 42, True, 80, 8, 1.2, 1, 1024, 576, 4, api_name='/video')
     v = out[0] if isinstance(out, (list, tuple)) else out
     return v['video'] if isinstance(v, dict) else v
