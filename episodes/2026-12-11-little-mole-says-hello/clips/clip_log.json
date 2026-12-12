@@ -12,5 +12,26 @@
   "seconds": 4.5,
   "took_s": 51.3,
   "at": "2026-12-12T07:25:48Z"
+ },
+ "01_title": {
+  "backend": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+  "prompt": "the little mole springs up out of the burrow with a stretchy squash-and-stretch pop, does a surprised double-take at the boy with big eyes, then both burst out laughing and wave. lively, expressive comedic cartoon animation, exaggerated squash and stretch, bouncy anticipation and follow-through, big funny facial expressions, playful slapstick timing, cartoon physics, gentle and toddler-safe, nobody gets hurt, steady camera",
+  "seconds": 4.5,
+  "took_s": 52.6,
+  "at": "2026-12-12T07:32:03Z"
+ },
+ "02_mole_wake": {
+  "backend": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+  "prompt": "the little mole does a huge exaggerated stretch, a wobbly yawn, rubs its eyes, its nose twitches, then it shakes its whole body awake like a wiggly jelly. lively, expressive comedic cartoon animation, exaggerated squash and stretch, bouncy anticipation and follow-through, big funny facial expressions, playful slapstick timing, cartoon physics, gentle and toddler-safe, nobody gets hurt, steady camera",
+  "seconds": 4.5,
+  "took_s": 59.7,
+  "at": "2026-12-12T07:33:02Z"
+ },
+ "03_chorus_a": {
+  "backend": "zerogpu-aoti/wan2-2-fp8da-aoti-faster",
+  "prompt": "everyone bounces with squash and stretch, the frog pops up behind the boy for a peekaboo surprise, the boy jumps with a funny surprised face, then all laugh and wave. lively, expressive comedic cartoon animation, exaggerated squash and stretch, bouncy anticipation and follow-through, big funny facial expressions, playful slapstick timing, cartoon physics, gentle and toddler-safe, nobody gets hurt, steady camera",
+  "seconds": 4.5,
+  "took_s": 51.2,
+  "at": "2026-12-12T07:33:54Z"
  }
 }
