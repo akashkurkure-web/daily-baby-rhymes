@@ -19,13 +19,43 @@ def post(url, headers, payload, timeout=120):
         return resp.read()
 
 
-def cloudflare(prompt, seed):
+GEN = {}  # per-episode generator settings from shots.json "generator"
+
+
+def multipart(fields):
+    b = '----dbr' + str(int(time.time() * 1000))
+    out = b''
+    for k, v in fields.items():
+        out += f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+    return out + f'--{b}--\r\n'.encode(), f'multipart/form-data; boundary={b}'
+
+
+def cloudflare(prompt, seed, sh=None):
     acct, tok = os.environ['CLOUDFLARE_ACCOUNT_ID'], os.environ['CLOUDFLARE_API_TOKEN']
-    url = f'https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/@cf/black-forest-labs/flux-1-schnell'
-    data = json.loads(post(url, {'Authorization': f'Bearer {tok}'}, {'prompt': prompt[:2048], 'steps': 8}))
-    if not data.get('success', True) or 'result' not in data:
+    base = f'https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/'
+    model = GEN.get('model', '@cf/black-forest-labs/flux-1-schnell')
+    if 'flux-2' in model:  # FLUX.2 models take multipart form data with width/height/seed
+        sh = sh or {}
+        body, ctype = multipart({'prompt': prompt[:2048], 'seed': seed,
+                                 'width': sh.get('width', GEN.get('width', 1024)), 'height': sh.get('height', GEN.get('height', 1024))})
+        req = urllib.request.Request(base + model, data=body, headers={'Authorization': f'Bearer {tok}', 'Content-Type': ctype})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as resp:
+                data = json.loads(resp.read())
+        except urllib.error.HTTPError as e:
+            fb = GEN.get('fallback')
+            msg = e.read(600).decode('utf-8', 'replace')
+            if not fb:
+                raise RuntimeError(f'{model} HTTP {e.code}: {msg}')
+            print(f'WARNING: {model} HTTP {e.code}: {msg} -> falling back to {fb} (logged)')
+            data = json.loads(post(base + fb, {'Authorization': f'Bearer {tok}'}, {'prompt': prompt[:2048], 'steps': 8}))
+            model = fb
+    else:
+        data = json.loads(post(base + model, {'Authorization': f'Bearer {tok}'}, {'prompt': prompt[:2048], 'steps': 8}))
+    res = data.get('result', data)
+    if not data.get('success', True) or not isinstance(res, dict) or 'image' not in res:
         raise RuntimeError(f'cloudflare error: {str(data)[:300]}')
-    return base64.b64decode(data['result']['image']), 'cloudflare/@cf/black-forest-labs/flux-1-schnell'
+    return base64.b64decode(res['image']), 'cloudflare/' + model
 
 
 def pollinations(prompt, seed):
@@ -56,7 +86,9 @@ backend = (cloudflare if 'cloudflare_workers_ai' in ready else fal if 'fal' in r
 if backend is None:
     sys.exit(f'STOP: ready generators {ready} have no keyframe backend here yet (ComfyUI goes through comfyui-mcp).')
 
-shots = json.load(open(os.path.join(EP, 'shots.json')))['shots']
+_cfg = json.load(open(os.path.join(EP, 'shots.json')))
+GEN.update(_cfg.get('generator', {}))
+shots = _cfg['shots']
 fdir = os.path.join(EP, 'frames'); os.makedirs(fdir, exist_ok=True)
 logp = os.path.join(EP, 'generation_log.json')
 log = json.load(open(logp)) if os.path.exists(logp) else []
@@ -66,7 +98,7 @@ for sh in shots:
     seed = sh['seed'] + bump
     for attempt in range(3):
         try:
-            img, model = backend(sh['prompt'], seed)
+            img, model = backend(sh['prompt'], seed, sh) if backend is cloudflare else backend(sh['prompt'], seed)
             break
         except urllib.error.HTTPError as e:
             body = e.read(600).decode('utf-8', 'replace')

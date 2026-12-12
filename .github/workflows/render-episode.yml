@@ -12,7 +12,7 @@ on:
         required: true
       step:
         type: choice
-        options: [keyframes, full, render-only, animate, animate-kaggle, voice-test]
+        options: [keyframes, full, render-only, animate, animate-kaggle, voice-test, silent_short]
         default: keyframes
       only:
         description: "Optional: regenerate only these shot ids, comma-separated (e.g. 01_title,08_goodbye)"
@@ -40,6 +40,9 @@ jobs:
         id: req
         run: |
           echo "episode=${{ inputs.episode }}" >> "$GITHUB_OUTPUT"; echo "step=${{ inputs.step }}" >> "$GITHUB_OUTPUT"
+          # silent episodes (no narration; music/SFX mixed by assemble_silent.py) skip Kokoro + assemble.py
+          S=$(python3 -c "import json,sys;print(str(json.load(open(sys.argv[1]+'/shots.json')).get('silent',False)).lower())" "${{ inputs.episode }}" 2>/dev/null || echo false)
+          echo "silent=$S" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Install ffmpeg + python deps
@@ -80,12 +83,17 @@ jobs:
         run: |
           if [ -n "${{ inputs.only }}" ]; then O="--only ${{ inputs.only }}"; else O=""; fi
           python3 scripts/kaggle_animate.py "${{ steps.req.outputs.episode }}" $O
+      - name: Silent episode (scene clips + stitched 9:16, music/SFX)
+        if: steps.req.outputs.step != 'keyframes' && steps.req.outputs.silent == 'true'
+        run: |
+          python3 scripts/assemble_silent.py "${{ steps.req.outputs.episode }}" --preview
+          python3 scripts/assemble_silent.py "${{ steps.req.outputs.episode }}" --format 9x16
       - name: Cache Kokoro model
-        if: steps.req.outputs.step != 'keyframes'
+        if: steps.req.outputs.step != 'keyframes' && steps.req.outputs.silent != 'true'
         uses: actions/cache@v4
         with: { path: models/kokoro, key: kokoro-v1.0 }
       - name: Narration (Kokoro, free)
-        if: steps.req.outputs.step != 'keyframes'
+        if: steps.req.outputs.step != 'keyframes' && steps.req.outputs.silent != 'true'
         run: |
           mkdir -p models/kokoro
           for f in kokoro-v1.0.onnx voices-v1.0.bin; do
@@ -93,7 +101,7 @@ jobs:
           done
           python3 scripts/tts_kokoro.py "${{ steps.req.outputs.episode }}" models/kokoro
       - name: Render 16:9 + 9:16
-        if: steps.req.outputs.step != 'keyframes'
+        if: steps.req.outputs.step != 'keyframes' && steps.req.outputs.silent != 'true'
         run: |
           python3 scripts/make_lullaby.py assets/music/lullaby_xylo_01.wav 120
           python3 scripts/assemble.py "${{ steps.req.outputs.episode }}" --format 16x9
@@ -104,9 +112,13 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f "$E/frames" "$E/generation_log.json" 2>/dev/null || true
           [ -d "$E/clips" ] && git add -f "$E/clips" || true
-          [ -d "$E/render" ] && git add -f "$E/render" "$E/captions" "$E/audio/timing.json" || true
+          [ -d "$E/render" ] && git add -f "$E/render" || true
+          [ -d "$E/captions" ] && git add -f "$E/captions" || true
+          [ -d "$E/audio" ] && git add -f "$E/audio" || true
           git commit -m "Generated outputs for $E (${{ steps.req.outputs.step }})" || echo "nothing to commit"
-          git pull --rebase -q origin main && git push origin HEAD:main
+          # push back to the branch the workflow was run from (main or a claude/* branch)
+          B="${GITHUB_REF_NAME}"
+          git pull --rebase -q origin "$B" && git push origin HEAD:"$B"
       - uses: actions/upload-artifact@v4
         if: always()
         with:

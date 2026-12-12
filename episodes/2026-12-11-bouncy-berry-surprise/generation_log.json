@@ -1,0 +1,90 @@
+[
+ {
+  "shot": "01_hook",
+  "model": "cloudflare/@cf/black-forest-labs/flux-2-klein-4b",
+  "seed": 2101,
+  "prompt": "original 3D animated children's storybook style, soft high-detail 3D render, warm sun-dappled mossy forest clearing, golden sunbeams filtering through trees. Close-up low-angle shot of a tiny chubby brown mole (not a hamster) with soft velvety warm hazelnut-brown fur with a cream muzzle, small round pink nose, and big sparkling dark eyes peeking curiously out of a cozy mossy tree-root burrow, staring in wonder at a single large shiny red strawberry resting on a mossy stone in the foreground, wildflowers and soft clover, shallow depth of field, warm family-friendly lighting, vertical 9:16 portrait composition, characters centered in frame, no text, no watermark, no logo",
+  "file": "episodes/2026-12-11-bouncy-berry-surprise/frames/01_hook.jpg",
+  "time": "2026-12-11T11:45:17Z"
+ },
+ {
+  "shot": "02_pip",
+  "model": "cloudflare/@cf/black-forest-labs/flux-2-klein-4b",
+  "seed": 2102,
+  "prompt": "original 3D animated children's storybook style, soft high-detail 3D render, warm sun-dappled mossy forest clearing. Medium shot of a tiny minty spring-green frog with smooth glossy skin, a few pale freckles, soft peach-cream belly, and big round amber eyes perched eagerly behind a large shiny red strawberry on a mossy stone. In the background on the left, a tiny chubby brown mole (not a hamster) with soft warm hazelnut-brown fur with a cream muzzle and a pink nose stands by a mossy burrow smiling, soft golden sunlight, lush ferns and tiny daisies, shallow depth of field, vertical 9:16 portrait composition, characters centered in frame, no text, no watermark, no logo",
+  "file": "episodes/2026-12-11-bouncy-berry-surprise/frames/02_pip.jpg",
+  "time": "2026-12-11T11:45:28Z"
+ },
+ {
+  "shot": "03_reach",
+  "model": "cloudflare/@cf/black-forest-labs/flux-2-klein-4b",
+  "seed": 2103,
+  "prompt": "original 3D animated children's storybook style, soft high-detail 3D render, warm sunlit forest floor. Eye-level medium shot showing a tiny chubby brown mole (not a hamster) with velvety warm hazelnut-brown fur with a cream muzzle and pink paws on the left and a tiny minty spring-green frog with a peach-cream belly and big amber eyes on the right, both leaning eagerly toward a large shiny red strawberry sitting on a smooth mossy rock between them, playful cheerful expressions, golden dappled sunlight, wildflowers and small red mushrooms nearby, vertical 9:16 portrait composition, characters centered in frame, no text, no watermark, no logo",
+  "file": "episodes/2026-12-11-bouncy-berry-surprise/frames/03_reach.jpg",
+  "time": "2026-12-11T11:45:36Z"
+ },
+ {
+  "shot": "04_catapult",
+  "model": "cloudflare/@cf/black-forest-labs/flux-2-klein-4b",
+  "seed": 2104,
+  "prompt": "original 3D animated children's storybook style, soft high-detail 3D render, sun-dappled mossy woodland clearing. Dynamic playful shot of a tiny minty spring-green frog with a peach-cream belly bouncing playfully off a plump bouncy red toadstool mushroom next to a mossy rock, sending a shiny red strawberry flying upward into a bright golden sunbeam, while a tiny chubby brown mole (not a hamster) with soft warm hazelnut-brown fur with a cream muzzle watches with wide amazed eyes, sparkling dust particles in the air, soft vibrant colors, vertical 9:16 portrait composition, characters centered in frame, no text, no watermark, no logo",
+  "file": "episodes/2026-12-11-bouncy-berry-surprise/frames/04_catapult.jpg",
+  "time": "2026-12-11T11:46:00Z"
+ },
+ {
+  "shot": "05_lookup",
+  "model": "cloudflare/@cf/black-forest-labs/flux-2-klein-4b",
+  "seed": 2105,
+  "prompt": "original 3D animated children's storybook style, soft high-detail 3D render, warm sunlit woodland clearing. Low-angle front shot of a tiny chubby brown mole (not a hamster) with velvety warm hazelnut-brown fur with a cream muzzle and a tiny minty spring-green frog with a peach-cream belly sitting side by side on soft green moss, both tilting their heads straight up toward the sky with huge round wide eyes and cute surprised O-shaped mouths, warm golden sunlight shining down on their faces, soft blurred forest trees behind them, vertical 9:16 portrait composition, characters centered in frame, no text, no watermark, no logo",
+  "file": "episodes/2026-12-11-bouncy-berry-surprise/frames/05_lookup.jpg",
+  "time": "2026-12-11T11:46:08Z"
+ },
+ {
+  "shot": "06_berryhat",
+  "model": "cloudflare/@cf/black-forest-labs/flux-2-klein-4b",
+  "seed": 2106,
+  "prompt": "original 3D animated children's storybook style, soft high-detail 3D render, sunlit mossy forest clearing. Close-up funny shot of a tiny chubby brown mole (not a hamster) with soft warm hazelnut-brown fur with a cream muzzle and a pink nose sitting on green moss with a large shiny red strawberry balanced right on top of his head like a tiny hat, looking upward with cute crossed eyes and a silly surprised smile, golden sunbeams and clover flowers around him, crisp soft fur detail, vertical 9:16 portrait composition, characters centered in frame, no text, no watermark, no logo",
+  "file": "episodes/2026-12-11-bouncy-berry-surprise/frames/06_berryhat.jpg",
+  "time": "2026-12-11T11:46:16Z"
+ },
+ {
+  "shot": "07_laugh",
+  "model": "cloudflare/@cf/black-forest-labs/flux-2-klein-4b",
+  "seed": 2107,
+  "prompt": "original 3D animated children's storybook style, soft high-detail 3D render, warm sun-dappled forest floor. Medium close-up of a tiny minty spring-green frog with a peach-cream belly lying on his back on plush green moss surrounded by tiny white daisies, laughing joyfully with squinting happy eyes, wide open cheerful smile, holding his peach-cream belly and kicking his tiny webbed mint-green feet in the air, warm golden afternoon light, vertical 9:16 portrait composition, characters centered in frame, no text, no watermark, no logo",
+  "file": "episodes/2026-12-11-bouncy-berry-surprise/frames/07_laugh.jpg",
+  "time": "2026-12-11T11:46:23Z"
+ },
+ {
+  "shot": "08_share",
+  "model": "cloudflare/@cf/black-forest-labs/flux-2-klein-4b",
+  "seed": 2108,
+  "prompt": "original 3D animated children's storybook style, soft high-detail 3D render, cozy mossy forest clearing. Medium shot of a tiny chubby brown mole (not a hamster) with soft warm hazelnut-brown fur with a cream muzzle smiling happily beside a tiny minty spring-green frog with a peach-cream belly; between them on a flat green clover leaf sit two neat juicy halves of a bright red strawberry glistening in warm golden sunlight, tiny wildflowers and soft moss all around, vertical 9:16 portrait composition, characters centered in frame, no text, no watermark, no logo",
+  "file": "episodes/2026-12-11-bouncy-berry-surprise/frames/08_share.jpg",
+  "time": "2026-12-11T11:46:39Z"
+ },
+ {
+  "shot": "09_crunch",
+  "model": "cloudflare/@cf/black-forest-labs/flux-2-klein-4b",
+  "seed": 2109,
+  "prompt": "original 3D animated children's storybook style, soft high-detail 3D render, warm golden forest clearing. Heartwarming close-up of a tiny chubby brown mole (not a hamster) with warm hazelnut-brown fur and a cream muzzle and a tiny minty spring-green frog with a peach-cream belly sitting closely together on soft moss, each holding a juicy half of a red strawberry in their little paws, cheeks slightly puffed with happy rosy smiles and sparkling eyes, warm sunbeams and floating golden pollen, vertical 9:16 portrait composition, characters centered in frame, no text, no watermark, no logo",
+  "file": "episodes/2026-12-11-bouncy-berry-surprise/frames/09_crunch.jpg",
+  "time": "2026-12-11T11:46:47Z"
+ },
+ {
+  "shot": "10_hug",
+  "model": "cloudflare/@cf/black-forest-labs/flux-2-klein-4b",
+  "seed": 2110,
+  "prompt": "original 3D animated children's storybook style, soft high-detail 3D render, magical golden hour mossy forest clearing. Wide heartwarming shot of a tiny chubby brown mole (not a hamster) with soft warm hazelnut-brown fur with a cream muzzle and a tiny minty spring-green frog with a peach-cream belly hugging happily in front of a cozy mossy tree-root burrow surrounded by buttercups and daisies, two tiny glowing golden butterflies fluttering gently above them, warm sunbeams filtering through tall trees, vertical 9:16 portrait composition, characters centered in frame, no text, no watermark, no logo",
+  "file": "episodes/2026-12-11-bouncy-berry-surprise/frames/10_hug.jpg",
+  "time": "2026-12-11T11:46:57Z"
+ },
+ {
+  "shot": "thumb",
+  "model": "cloudflare/@cf/black-forest-labs/flux-2-klein-4b",
+  "seed": 2199,
+  "prompt": "original 3D animated children's storybook style, ultra-vibrant soft-render quality close-up of a super cute tiny hazelnut-brown mole (not a hamster) with a big shiny red strawberry balanced on his head looking cross-eyed and surprised, while a tiny minty spring-green frog with a peach-cream belly laughs beside him in a sunlit magical forest, big expressive eyes, bright warm colors, clean background, zero text, no watermark, no logo",
+  "file": "episodes/2026-12-11-bouncy-berry-surprise/frames/thumb.jpg",
+  "time": "2026-12-11T11:47:03Z"
+ }
+]
