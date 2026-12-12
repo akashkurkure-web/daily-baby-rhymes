@@ -49,3 +49,9 @@ Make both from one script when possible: long-form first, then a Short from the 
 - Audience: Made for Kids (COPPA). No calls to comment, no external links aimed at children.
 - Add the altered/synthetic content disclosure when YouTube's policy requires it, and say in the description that visuals are AI-assisted.
 - Keep each episode distinct (new lyrics, characters, scenes) to avoid "repetitious/mass-produced" demonetisation.
+
+## Animation style (Akash, 2026-12-12)
+- Real animated clips only (image-to-video), not stills. Motion should be lively classic-cartoon comedy: squash and stretch,
+  anticipation, double-takes, peekaboo, tiptoe sneaking, springy hops, spins, wiggles, surprise reveals, big funny faces.
+- Keep it toddler-safe: no hitting, chasing in fear, falling hard, injury or crying. Nobody gets hurt.
+- Never name an existing cartoon, studio or character in prompts or metadata (copyright). Describe the action instead.

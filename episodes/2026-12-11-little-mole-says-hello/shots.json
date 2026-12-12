@@ -12,57 +12,57 @@
    "scene": "title",
    "prompt": "wide establishing shot outdoors in a sun-dappled mossy forest clearing at golden hour, tall trees with soft bokeh, daisies and red-capped mushrooms on the moss, warm glowing light. one small round furry baby mole animal (cocoa-brown fur, tiny coral-pink button nose, small pink paws, mint-green knitted scarf) peeking happily out of a round burrow in the ground, an animal not a person, and beside it a cute cartoon toddler boy (short neat black hair with a soft side fringe, big warm brown eyes, warm light-brown skin, rosy cheeks, navy-blue kurta with tiny gold dots, white pajama pants, thin silver bangle) kneeling and waving hello with a big smile. Only these two characters. original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos",
    "seed": 101,
-   "motion": "the little mole pops up out of the burrow and wiggles happily while the boy waves hello and smiles"
+   "motion": "the little mole springs up out of the burrow with a stretchy squash-and-stretch pop, does a surprised double-take at the boy with big eyes, then both burst out laughing and wave"
   },
   {
    "id": "02_mole_wake",
    "scene": "mole_wake",
    "prompt": "close-up of Little Mole, an original baby mole character with warm cocoa-brown velvety fur, a short rounded coral-pink nose, big friendly dark eyes, rosy cheeks, small pink digging paws, wearing a tiny mint-green knitted scarf, stretching and yawning sleepily with a gentle smile, half out of a cozy burrow, morning sun rays behind, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos",
    "seed": 102,
-   "motion": "the little mole stretches its arms, yawns, blinks and smiles sleepily"
+   "motion": "the little mole does a huge exaggerated stretch, a wobbly yawn, rubs its eyes, its nose twitches, then it shakes its whole body awake like a wiggly jelly"
   },
   {
    "id": "03_chorus_a",
    "scene": "chorus",
    "prompt": "medium-wide shot outdoors in a sun-dappled mossy forest clearing at golden hour, tall trees with soft bokeh, daisies and red-capped mushrooms on the moss, warm glowing light. Exactly four friends standing side by side waving hello at the camera with big smiles: a cute cartoon toddler boy (short neat black hair with a soft side fringe, big warm brown eyes, warm light-brown skin, rosy cheeks, navy-blue kurta with tiny gold dots, white pajama pants, thin silver bangle), one small round furry baby mole animal (cocoa-brown fur, tiny coral-pink button nose, small pink paws, mint-green knitted scarf), one baby frog (teal-green skin with butter-yellow spots, cream belly, little red-and-white mushroom cap hat), and one baby bunny (fluffy cream fur, peach inner ears, small lavender flower behind one ear). Only one of each animal, no duplicates, no other characters, no indoor studio backdrop. original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos",
    "seed": 103,
-   "motion": "the boy and the animal friends wave hello and bounce happily on the spot"
+   "motion": "everyone bounces with squash and stretch, the frog pops up behind the boy for a peekaboo surprise, the boy jumps with a funny surprised face, then all laugh and wave"
   },
   {
    "id": "04_frog",
    "scene": "frog",
    "prompt": "Froggy, an original baby frog character with soft teal-green skin covered in small butter-yellow spots, a pale cream belly, big round friendly eyes, a wide gentle smile, wearing a little red-and-white mushroom cap as a hat, mid-hop over a small mossy log, joyful, Little Mole, an original baby mole character with warm cocoa-brown velvety fur, a short rounded coral-pink nose, big friendly dark eyes, rosy cheeks, small pink digging paws, wearing a tiny mint-green knitted scarf watching and clapping in the background, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos",
    "seed": 104,
-   "motion": "the frog jumps up high in a joyful hop and lands softly, the mole claps in the background"
+   "motion": "the frog crouches low, springs super high in a stretchy cartoon hop, spins once in the air, lands with a bouncy squash, the mole claps with delight"
   },
   {
    "id": "05_chorus_b",
    "scene": "chorus",
    "prompt": "low-angle shot outdoors in a sun-dappled mossy forest clearing at golden hour, tall trees with soft bokeh, daisies and red-capped mushrooms on the moss, warm glowing light. Exactly four friends dancing in a little circle holding hands, joyful: a cute cartoon toddler boy (short neat black hair with a soft side fringe, big warm brown eyes, warm light-brown skin, rosy cheeks, navy-blue kurta with tiny gold dots, white pajama pants, thin silver bangle), one small round furry baby mole animal (cocoa-brown fur, tiny coral-pink button nose, small pink paws, mint-green knitted scarf), one baby frog (teal-green skin with butter-yellow spots, cream belly, little red-and-white mushroom cap hat), and one baby bunny (fluffy cream fur, peach inner ears, small lavender flower behind one ear). Only one of each animal, no duplicates, no other characters, no indoor studio backdrop. original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos",
    "seed": 105,
-   "motion": "the friends dance in a little circle, hopping and swaying happily"
+   "motion": "the friends tiptoe sneakily in a line with big exaggerated steps, then twirl and spin in a happy dance"
   },
   {
    "id": "06_bunny",
    "scene": "bunny",
    "prompt": "Bunny, an original baby bunny character with fluffy cream fur, peach-colored inner ears, a tiny pink nose, big sparkly brown eyes, rosy cheeks, a small lavender flower tucked behind one ear gently offering one shiny round red berry to Little Mole, an original baby mole character with warm cocoa-brown velvety fur, a short rounded coral-pink nose, big friendly dark eyes, rosy cheeks, small pink digging paws, wearing a tiny mint-green knitted scarf, both smiling, sharing, medium shot, sun-dappled mossy forest clearing at golden hour, tiny daisies and red-capped mushrooms, soft bokeh trees, warm glowing light, original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos",
    "seed": 106,
-   "motion": "the bunny hops forward and hands the red berry to the mole, both smile and their ears wiggle"
+   "motion": "the bunny tiptoes in hiding the berry behind its back, then surprise-reveals it, the mole's eyes pop wide with delight and its ears wiggle"
   },
   {
    "id": "07_chorus_c",
    "scene": "chorus",
    "prompt": "wide shot outdoors in a sun-dappled mossy forest clearing at golden hour, tall trees with soft bokeh, daisies and red-capped mushrooms on the moss, warm glowing light. Exactly four friends sitting together on a mossy log, waving hello, cheerful: a cute cartoon toddler boy (short neat black hair with a soft side fringe, big warm brown eyes, warm light-brown skin, rosy cheeks, navy-blue kurta with tiny gold dots, white pajama pants, thin silver bangle), one small round furry baby mole animal (cocoa-brown fur, tiny coral-pink button nose, small pink paws, mint-green knitted scarf), one baby frog (teal-green skin with butter-yellow spots, cream belly, little red-and-white mushroom cap hat), and one baby bunny (fluffy cream fur, peach inner ears, small lavender flower behind one ear). Only one of each animal, no duplicates, no other characters, no indoor studio backdrop. original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos",
    "seed": 107,
-   "motion": "the boy and the friends wave hello and sway side to side cheerfully"
+   "motion": "the friends play peekaboo behind the log, popping up one by one with funny faces, giggling and waving"
   },
   {
    "id": "08_goodbye",
    "scene": "goodbye",
    "prompt": "wide shot outdoors in a mossy forest clearing at gentle twilight, lavender and peach sky between the trees, glowing fireflies, a smiling crescent moon. Exactly four friends cuddled together on soft moss, waving goodbye sleepily: a cute cartoon toddler boy (short neat black hair with a soft side fringe, big warm brown eyes, warm light-brown skin, rosy cheeks, navy-blue kurta with tiny gold dots, white pajama pants, thin silver bangle), one small round furry baby mole animal (cocoa-brown fur, tiny coral-pink button nose, small pink paws, mint-green knitted scarf), one baby frog (teal-green skin with butter-yellow spots, cream belly, little red-and-white mushroom cap hat), and one baby bunny (fluffy cream fur, peach inner ears, small lavender flower behind one ear). Only one of each animal, no duplicates, no other characters, no indoor studio backdrop. original 3D animated children's storybook illustration, soft clay-like stylized render, rounded cute proportions, warm honey and moss-green palette with peach accents, soft diffuse light, gentle shadows, shallow depth of field, wholesome and calm, original character design, no text, no watermark, no logos",
    "seed": 108,
-   "motion": "the friends wave goodbye slowly and sleepily, fireflies drift and twinkle"
+   "motion": "the friends do big slow sleepy yawns one after another like a wave, wave goodbye, eyes droop closed with sleepy smiles, fireflies twinkle"
   }
  ],
- "motion_style": "gentle smooth 3D cartoon animation, soft bouncy natural motion, steady camera, slow gentle push-in"
+ "motion_style": "lively, expressive comedic cartoon animation, exaggerated squash and stretch, bouncy anticipation and follow-through, big funny facial expressions, playful slapstick timing, cartoon physics, gentle and toddler-safe, nobody gets hurt, steady camera"
 }
